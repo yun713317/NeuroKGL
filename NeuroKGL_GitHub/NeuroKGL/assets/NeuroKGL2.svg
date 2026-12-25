@@ -1,0 +1,406 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="2040" height="1040" viewBox="0 0 2040 1040" role="img"><title>NeuroKGL 创新模块详图</title><desc>路径评分与证据重排备选分支，软权重检索及跨模态交互。图中权重横条按真实公开路径数据绘制，其余信号为运算示意。AI 辅助绘制的研究示意稿，不含个人数据。</desc><defs><marker id="arrow0" markerWidth="13" markerHeight="13" refX="11.5" refY="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0L12,6 0,12Z" fill="#273B55"/></marker><marker id="arrow1" markerWidth="13" markerHeight="13" refX="11.5" refY="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0L12,6 0,12Z" fill="#087467"/></marker><marker id="arrow2" markerWidth="13" markerHeight="13" refX="11.5" refY="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0L12,6 0,12Z" fill="#2E5F9D"/></marker><marker id="arrow3" markerWidth="13" markerHeight="13" refX="11.5" refY="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0L12,6 0,12Z" fill="#644797"/></marker><marker id="arrow4" markerWidth="13" markerHeight="13" refX="11.5" refY="6" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0L12,6 0,12Z" fill="#A55322"/></marker></defs>
+<rect x="0" y="0" width="2040" height="1040" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.8" />
+<g id="retrieval" inkscape:label="知识路径压缩与评分">
+<text x="25" y="53" text-anchor="start" xml:space="preserve" font-size="34" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">A. 知识路径压缩与脑区权重计算</text>
+<rect x="17" y="80" width="1043" height="861" rx="22" fill="#FFFFFF" stroke="#4C6179" stroke-width="2.1" stroke-dasharray="12 9"/>
+<rect x="39" y="106" width="327" height="550" rx="19" fill="#E3F6F0" stroke="#087467" stroke-width="1.8" />
+<text x="202" y="149" text-anchor="middle" xml:space="preserve" font-size="28" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">PrimeKG 路径检索</text>
+<text x="92" y="199" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">表型</text>
+<text x="202" y="199" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">桥接疾病</text>
+<text x="312" y="199" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">脑区</text>
+<g transform="translate(91 220) scale(1.22)">
+<path d="M0 8L90 0" fill="none" stroke="#ABBFCA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M0 8L90 34" fill="none" stroke="#ABBFCA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M0 51L90 0" fill="none" stroke="#ABBFCA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M0 51L90 34" fill="none" stroke="#ABBFCA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M0 51L90 69" fill="none" stroke="#ABBFCA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M0 51L90 101" fill="none" stroke="#ABBFCA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M0 95L90 69" fill="none" stroke="#ABBFCA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M0 95L90 101" fill="none" stroke="#ABBFCA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M90 0L180 8" fill="none" stroke="#ABBFCA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M90 0L180 51" fill="none" stroke="#ABBFCA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M90 34L180 8" fill="none" stroke="#ABBFCA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M90 34L180 51" fill="none" stroke="#ABBFCA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M90 69L180 51" fill="none" stroke="#ABBFCA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M90 69L180 95" fill="none" stroke="#ABBFCA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M90 101L180 51" fill="none" stroke="#ABBFCA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M90 101L180 95" fill="none" stroke="#ABBFCA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M0 51L90 34L180 8" fill="none" stroke="#087467" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M0 51L90 69L180 95" fill="none" stroke="#77BCAE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"  />
+<circle cx="0" cy="8" r="9" fill="#FFFFFF" stroke="#087467" stroke-width="2.7"/>
+<circle cx="0" cy="51" r="9" fill="#087467" stroke="#087467" stroke-width="2.7"/>
+<circle cx="0" cy="95" r="9" fill="#FFFFFF" stroke="#087467" stroke-width="2.7"/>
+<circle cx="90" cy="0" r="9" fill="#FFFFFF" stroke="#644797" stroke-width="2.7"/>
+<circle cx="90" cy="34" r="9" fill="#644797" stroke="#644797" stroke-width="2.7"/>
+<circle cx="90" cy="69" r="9" fill="#FFFFFF" stroke="#644797" stroke-width="2.7"/>
+<circle cx="90" cy="101" r="9" fill="#FFFFFF" stroke="#644797" stroke-width="2.7"/>
+<circle cx="180" cy="8" r="9" fill="#2E5F9D" stroke="#2E5F9D" stroke-width="2.7"/>
+<circle cx="180" cy="51" r="9" fill="#FFFFFF" stroke="#2E5F9D" stroke-width="2.7"/>
+<circle cx="180" cy="95" r="9" fill="#FFFFFF" stroke="#2E5F9D" stroke-width="2.7"/>
+</g>
+<path d="M67 368H337" fill="none" stroke="#9CCABD" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"  />
+<text x="202" y="409" text-anchor="middle" xml:space="preserve" font-size="26" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">候选路径筛选</text>
+<path d="M69 449l9 8 17 -21" fill="none" stroke="#087467" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"  />
+<text x="112" y="458" text-anchor="start" xml:space="preserve" font-size="22" font-weight="400" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">筛选正向表型标注</text>
+<path d="M69 503l9 8 17 -21" fill="none" stroke="#087467" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"  />
+<text x="112" y="512" text-anchor="start" xml:space="preserve" font-size="22" font-weight="400" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">排除目标诊断节点</text>
+<path d="M69 557l9 8 17 -21" fill="none" stroke="#087467" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"  />
+<text x="112" y="566" text-anchor="start" xml:space="preserve" font-size="22" font-weight="400" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">合并重复的表型关系</text>
+<path d="M201 579v24" fill="none" stroke="#087467" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow1)" />
+<text x="202" y="636" text-anchor="middle" xml:space="preserve" font-size="25" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">按表型和脑区分组</text>
+</g>
+<g id="main-score" inkscape:label="主模型路径压缩">
+<rect x="420" y="106" width="610" height="234" rx="19" fill="#EAF2FE" stroke="#2E5F9D" stroke-width="1.8" />
+<text x="725" y="145" text-anchor="middle" xml:space="preserve" font-size="28" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">NeuroKGL 主模型</text>
+<rect x="435" y="163" width="247" height="113" rx="12" fill="#FFFFFF" stroke="#2E5F9D" stroke-width="1.4" />
+<text x="558" y="195" text-anchor="middle" xml:space="preserve" font-size="24" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">冻结 MiniLM</text>
+<rect x="451" y="215" width="31" height="8" rx="2" fill="#4D7BBD" stroke="none" stroke-width="1.8" />
+<rect x="451" y="225" width="31" height="8" rx="2" fill="#A4C3EF" stroke="none" stroke-width="1.8" />
+<rect x="451" y="235" width="31" height="8" rx="2" fill="#254E91" stroke="none" stroke-width="1.8" />
+<rect x="451" y="245" width="31" height="8" rx="2" fill="#7EA6DC" stroke="none" stroke-width="1.8" />
+<rect x="495" y="215" width="31" height="8" rx="2" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="495" y="225" width="31" height="8" rx="2" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="495" y="235" width="31" height="8" rx="2" fill="#49B2A1" stroke="none" stroke-width="1.8" />
+<rect x="495" y="245" width="31" height="8" rx="2" fill="#249584" stroke="none" stroke-width="1.8" />
+<text x="605" y="243" text-anchor="middle" xml:space="preserve" font-size="21" font-weight="400" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">余弦相似度</text>
+<path d="M682 222h50" fill="none" stroke="#273B55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow0)" />
+<rect x="732" y="163" width="282" height="113" rx="12" fill="#FFFFFF" stroke="#2E5F9D" stroke-width="1.4" />
+<text x="873" y="195" text-anchor="middle" xml:space="preserve" font-size="23" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">节点度惩罚与组内筛选</text>
+<rect x="750" y="245.34" width="11" height="10.66" rx="3" fill="#A4C3EF" stroke="none" stroke-width="1.8" />
+<rect x="767" y="234.68" width="11" height="21.32" rx="3" fill="#7EA6DC" stroke="none" stroke-width="1.8" />
+<rect x="784" y="215.82" width="11" height="40.18" rx="3" fill="#254E91" stroke="none" stroke-width="1.8" />
+<rect x="801" y="240.83" width="11" height="15.17" rx="3" fill="#A4C3EF" stroke="none" stroke-width="1.8" />
+<path d="M747 256h68" fill="none" stroke="#9EB0C2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M825 234h34" fill="none" stroke="#273B55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow0)" />
+<text x="933" y="245" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">保留最高分</text>
+<text x="725" y="318" xml:space="preserve" font-family="DejaVu Serif, Cambria Math, serif" text-anchor="middle" font-size="29" fill="#000000">s = exp(z) / √d</text>
+</g>
+<g id="rag-score" inkscape:label="公开证据分级与重排">
+<rect x="420" y="371" width="610" height="285" rx="19" fill="#FFF3DB" stroke="#A55322" stroke-width="1.8" />
+<text x="725" y="409" text-anchor="middle" xml:space="preserve" font-size="27" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">NeuroKGL-RAG 文献证据重排</text>
+<text x="725" y="446" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="400" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">每组选择度最小的桥接节点，核对原文与出处</text>
+<rect x="436" y="465" width="345" height="122" rx="14" fill="#FFFFFF" stroke="#A55322" stroke-width="1.4" />
+<text x="608" y="498" text-anchor="middle" xml:space="preserve" font-size="23" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">有引文时由 Qwen 判定</text>
+<rect x="449" y="516" width="129" height="52" rx="8" fill="#FFF3DB" stroke="#CDA874" stroke-width="1.4" />
+<text x="514" y="550" text-anchor="middle" xml:space="preserve" font-size="21" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">证据匹配度</text>
+<path d="M579 542h45" fill="none" stroke="#273B55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow0)" />
+<rect x="626" y="516" width="139" height="52" rx="8" fill="#FFF3DB" stroke="#CDA874" stroke-width="1.4" />
+<text x="696" y="550" text-anchor="middle" xml:space="preserve" font-size="21" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">证据优先级</text>
+<rect x="809" y="465" width="205" height="122" rx="14" fill="#FFFFFF" stroke="#A55322" stroke-width="1.4" />
+<text x="911" y="502" text-anchor="middle" xml:space="preserve" font-size="23" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">无可用引文</text>
+<path d="M910 512v23" fill="none" stroke="#A55322" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow4)" />
+<text x="911" y="566" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="400" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">沿用结构分数</text>
+<text x="725" y="633" text-anchor="middle" xml:space="preserve" font-size="24" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">证据分数 = f / √d，缺少支持时不上调</text>
+<path d="M366 355H393" fill="none" stroke="#273B55" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"  />
+<circle cx="393" cy="355" r="5" fill="#273B55" stroke="none" stroke-width="2"/>
+<path d="M393 355V222H420" fill="none" stroke="#2E5F9D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)" />
+<path d="M393 355V528H420" fill="none" stroke="#A55322" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow4)" />
+<path d="M1030 221H1045V701H1004" fill="none" stroke="#2E5F9D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)" />
+<path d="M724 656v23" fill="none" stroke="#A55322" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow4)" />
+<rect x="65" y="679" width="939" height="55" rx="14" fill="#F2EDFC" stroke="#644797" stroke-width="1.5" />
+<text x="535" y="716" text-anchor="middle" xml:space="preserve" font-size="25" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">选用其中一条评分分支，按表型逐行归一化得到权重矩阵 W</text>
+<path d="M538 734v24" fill="none" stroke="#644797" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow3)" />
+</g>
+<g id="example" inkscape:label="主模型权重示例">
+<rect x="39" y="758" width="992" height="164" rx="17" fill="#F6FBFA" stroke="#087467" stroke-width="1.6" />
+<text x="134" y="799" text-anchor="middle" xml:space="preserve" font-size="24" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">主模型权重</text>
+<text x="282" y="799" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">海马</text>
+<text x="388" y="799" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">颞叶</text>
+<text x="494" y="799" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">额叶</text>
+<text x="600" y="799" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">顶叶</text>
+<text x="706" y="799" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">脑室周边</text>
+<text x="812" y="799" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">皮质</text>
+<text x="918" y="799" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">白质</text>
+<text x="135" y="842" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">记忆障碍</text>
+<rect x="234" y="819" width="96" height="27" rx="4" fill="#E4EBEF" stroke="none" stroke-width="1.8" />
+<rect x="340" y="819" width="96" height="27" rx="4" fill="#E4EBEF" stroke="none" stroke-width="1.8" />
+<rect x="340" y="819" width="62.784318995720035" height="27" rx="4" fill="#218577" stroke="none" stroke-width="1.8" />
+<rect x="446" y="819" width="96" height="27" rx="4" fill="#E4EBEF" stroke="none" stroke-width="1.8" />
+<rect x="446" y="819" width="28.559941709184354" height="27" rx="4" fill="#A4DCCF" stroke="none" stroke-width="1.8" />
+<rect x="552" y="819" width="96" height="27" rx="4" fill="#E4EBEF" stroke="none" stroke-width="1.8" />
+<rect x="552" y="819" width="9.570031435772732" height="27" rx="4" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="658" y="819" width="96" height="27" rx="4" fill="#E4EBEF" stroke="none" stroke-width="1.8" />
+<rect x="658" y="819" width="21.810357568338322" height="27" rx="4" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="764" y="819" width="96" height="27" rx="4" fill="#E4EBEF" stroke="none" stroke-width="1.8" />
+<rect x="764" y="819" width="37.01801338544665" height="27" rx="4" fill="#A4DCCF" stroke="none" stroke-width="1.8" />
+<rect x="870" y="819" width="96" height="27" rx="4" fill="#E4EBEF" stroke="none" stroke-width="1.8" />
+<rect x="870" y="819" width="63.513150859026275" height="27" rx="4" fill="#218577" stroke="none" stroke-width="1.8" />
+<text x="135" y="894" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">言语障碍</text>
+<rect x="234" y="871" width="96" height="27" rx="4" fill="#E4EBEF" stroke="none" stroke-width="1.8" />
+<rect x="340" y="871" width="96" height="27" rx="4" fill="#E4EBEF" stroke="none" stroke-width="1.8" />
+<rect x="340" y="871" width="95.7467991993085" height="27" rx="4" fill="#086F65" stroke="none" stroke-width="1.8" />
+<rect x="446" y="871" width="96" height="27" rx="4" fill="#E4EBEF" stroke="none" stroke-width="1.8" />
+<rect x="552" y="871" width="96" height="27" rx="4" fill="#E4EBEF" stroke="none" stroke-width="1.8" />
+<rect x="658" y="871" width="96" height="27" rx="4" fill="#E4EBEF" stroke="none" stroke-width="1.8" />
+<rect x="658" y="871" width="19.08521128636148" height="27" rx="4" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="764" y="871" width="96" height="27" rx="4" fill="#E4EBEF" stroke="none" stroke-width="1.8" />
+<rect x="764" y="871" width="32.68124930155608" height="27" rx="4" fill="#A4DCCF" stroke="none" stroke-width="1.8" />
+<rect x="870" y="871" width="96" height="27" rx="4" fill="#E4EBEF" stroke="none" stroke-width="1.8" />
+<rect x="870" y="871" width="75.74255416626232" height="27" rx="4" fill="#086F65" stroke="none" stroke-width="1.8" />
+</g>
+<g id="inputs" inkscape:label="个体化加权与信号变换">
+<text x="1099" y="53" text-anchor="start" xml:space="preserve" font-size="34" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">B. 个性化脑区加权与跨模态交互</text>
+<rect x="1091" y="80" width="932" height="861" rx="22" fill="#FFFFFF" stroke="#4C6179" stroke-width="2.1" stroke-dasharray="12 9"/>
+<rect x="1115" y="106" width="535" height="186" rx="19" fill="#E3F6F0" stroke="#087467" stroke-width="1.8" />
+<text x="1382" y="149" text-anchor="middle" xml:space="preserve" font-size="28" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">个人表型与脑区关联</text>
+<text x="1211" y="193" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="400" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">激活 e</text>
+<text x="1381" y="193" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="400" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">图谱 W</text>
+<text x="1555" y="193" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="400" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">强度 r</text>
+<rect x="1139" y="228" width="8.916666666666666" height="26" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1151.4166666666667" y="228" width="8.916666666666666" height="26" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1163.8333333333333" y="228" width="8.916666666666666" height="26" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1176.25" y="228" width="8.916666666666666" height="26" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1188.6666666666667" y="228" width="8.916666666666666" height="26" rx="3" fill="#249584" stroke="none" stroke-width="1.8" />
+<rect x="1201.0833333333333" y="228" width="8.916666666666666" height="26" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1213.5" y="228" width="8.916666666666666" height="26" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1225.9166666666667" y="228" width="8.916666666666666" height="26" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1238.3333333333333" y="228" width="8.916666666666666" height="26" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1250.75" y="228" width="8.916666666666666" height="26" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1263.1666666666667" y="228" width="8.916666666666666" height="26" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1275.5833333333333" y="228" width="8.916666666666666" height="26" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<text x="1304" y="249" xml:space="preserve" font-family="DejaVu Serif, Cambria Math, serif" text-anchor="middle" font-size="27" fill="#000000">×</text>
+<rect x="1335" y="206" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1349.857142857143" y="206" width="11.357142857142858" height="4.35" rx="3" fill="#249584" stroke="none" stroke-width="1.8" />
+<rect x="1364.7142857142858" y="206" width="11.357142857142858" height="4.35" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1379.5714285714287" y="206" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1394.4285714285713" y="206" width="11.357142857142858" height="4.35" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1409.2857142857142" y="206" width="11.357142857142858" height="4.35" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1424.142857142857" y="206" width="11.357142857142858" height="4.35" rx="3" fill="#249584" stroke="none" stroke-width="1.8" />
+<rect x="1335" y="212.25" width="11.357142857142858" height="4.35" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1349.857142857143" y="212.25" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1364.7142857142858" y="212.25" width="11.357142857142858" height="4.35" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1379.5714285714287" y="212.25" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1394.4285714285713" y="212.25" width="11.357142857142858" height="4.35" rx="3" fill="#49B2A1" stroke="none" stroke-width="1.8" />
+<rect x="1409.2857142857142" y="212.25" width="11.357142857142858" height="4.35" rx="3" fill="#49B2A1" stroke="none" stroke-width="1.8" />
+<rect x="1424.142857142857" y="212.25" width="11.357142857142858" height="4.35" rx="3" fill="#49B2A1" stroke="none" stroke-width="1.8" />
+<rect x="1335" y="218.5" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1349.857142857143" y="218.5" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1364.7142857142858" y="218.5" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1379.5714285714287" y="218.5" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1394.4285714285713" y="218.5" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1409.2857142857142" y="218.5" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1424.142857142857" y="218.5" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1335" y="224.75" width="11.357142857142858" height="4.35" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1349.857142857143" y="224.75" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1364.7142857142858" y="224.75" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1379.5714285714287" y="224.75" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1394.4285714285713" y="224.75" width="11.357142857142858" height="4.35" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1409.2857142857142" y="224.75" width="11.357142857142858" height="4.35" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1424.142857142857" y="224.75" width="11.357142857142858" height="4.35" rx="3" fill="#249584" stroke="none" stroke-width="1.8" />
+<rect x="1335" y="231" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1349.857142857143" y="231" width="11.357142857142858" height="4.35" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1364.7142857142858" y="231" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1379.5714285714287" y="231" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1394.4285714285713" y="231" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1409.2857142857142" y="231" width="11.357142857142858" height="4.35" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1424.142857142857" y="231" width="11.357142857142858" height="4.35" rx="3" fill="#249584" stroke="none" stroke-width="1.8" />
+<rect x="1335" y="237.25" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1349.857142857143" y="237.25" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1364.7142857142858" y="237.25" width="11.357142857142858" height="4.35" rx="3" fill="#49B2A1" stroke="none" stroke-width="1.8" />
+<rect x="1379.5714285714287" y="237.25" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1394.4285714285713" y="237.25" width="11.357142857142858" height="4.35" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1409.2857142857142" y="237.25" width="11.357142857142858" height="4.35" rx="3" fill="#249584" stroke="none" stroke-width="1.8" />
+<rect x="1424.142857142857" y="237.25" width="11.357142857142858" height="4.35" rx="3" fill="#249584" stroke="none" stroke-width="1.8" />
+<rect x="1335" y="243.5" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1349.857142857143" y="243.5" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1364.7142857142858" y="243.5" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1379.5714285714287" y="243.5" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1394.4285714285713" y="243.5" width="11.357142857142858" height="4.35" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1409.2857142857142" y="243.5" width="11.357142857142858" height="4.35" rx="3" fill="#249584" stroke="none" stroke-width="1.8" />
+<rect x="1424.142857142857" y="243.5" width="11.357142857142858" height="4.35" rx="3" fill="#49B2A1" stroke="none" stroke-width="1.8" />
+<rect x="1335" y="249.75" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1349.857142857143" y="249.75" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1364.7142857142858" y="249.75" width="11.357142857142858" height="4.35" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1379.5714285714287" y="249.75" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1394.4285714285713" y="249.75" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1409.2857142857142" y="249.75" width="11.357142857142858" height="4.35" rx="3" fill="#49B2A1" stroke="none" stroke-width="1.8" />
+<rect x="1424.142857142857" y="249.75" width="11.357142857142858" height="4.35" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1335" y="256" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1349.857142857143" y="256" width="11.357142857142858" height="4.35" rx="3" fill="#249584" stroke="none" stroke-width="1.8" />
+<rect x="1364.7142857142858" y="256" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1379.5714285714287" y="256" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1394.4285714285713" y="256" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1409.2857142857142" y="256" width="11.357142857142858" height="4.35" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1424.142857142857" y="256" width="11.357142857142858" height="4.35" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1335" y="262.25" width="11.357142857142858" height="4.35" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1349.857142857143" y="262.25" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1364.7142857142858" y="262.25" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1379.5714285714287" y="262.25" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1394.4285714285713" y="262.25" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1409.2857142857142" y="262.25" width="11.357142857142858" height="4.35" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1424.142857142857" y="262.25" width="11.357142857142858" height="4.35" rx="3" fill="#249584" stroke="none" stroke-width="1.8" />
+<rect x="1335" y="268.5" width="11.357142857142858" height="4.35" rx="3" fill="#249584" stroke="none" stroke-width="1.8" />
+<rect x="1349.857142857143" y="268.5" width="11.357142857142858" height="4.35" rx="3" fill="#F9FFFD" stroke="none" stroke-width="1.8" />
+<rect x="1364.7142857142858" y="268.5" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1379.5714285714287" y="268.5" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1394.4285714285713" y="268.5" width="11.357142857142858" height="4.35" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1409.2857142857142" y="268.5" width="11.357142857142858" height="4.35" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1424.142857142857" y="268.5" width="11.357142857142858" height="4.35" rx="3" fill="#249584" stroke="none" stroke-width="1.8" />
+<rect x="1335" y="274.75" width="11.357142857142858" height="4.35" rx="3" fill="#249584" stroke="none" stroke-width="1.8" />
+<rect x="1349.857142857143" y="274.75" width="11.357142857142858" height="4.35" rx="3" fill="#49B2A1" stroke="none" stroke-width="1.8" />
+<rect x="1364.7142857142858" y="274.75" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1379.5714285714287" y="274.75" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1394.4285714285713" y="274.75" width="11.357142857142858" height="4.35" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1409.2857142857142" y="274.75" width="11.357142857142858" height="4.35" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1424.142857142857" y="274.75" width="11.357142857142858" height="4.35" rx="3" fill="#249584" stroke="none" stroke-width="1.8" />
+<path d="M1446 242h37" fill="none" stroke="#273B55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow0)" />
+<rect x="1493" y="228" width="15.5" height="26" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1512" y="228" width="15.5" height="26" rx="3" fill="#249584" stroke="none" stroke-width="1.8" />
+<rect x="1531" y="228" width="15.5" height="26" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1550" y="228" width="15.5" height="26" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1569" y="228" width="15.5" height="26" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1588" y="228" width="15.5" height="26" rx="3" fill="#49B2A1" stroke="none" stroke-width="1.8" />
+<rect x="1607" y="228" width="15.5" height="26" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1688" y="106" width="310" height="186" rx="19" fill="#EAF2FE" stroke="#2E5F9D" stroke-width="1.8" />
+<text x="1843" y="149" text-anchor="middle" xml:space="preserve" font-size="27" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">MRI 区域信号</text>
+<text x="1843" y="193" text-anchor="middle" xml:space="preserve" font-size="23" font-weight="400" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">分组标准化 h</text>
+<rect x="1753" y="247.28051282051283" width="20.714285714285715" height="24.719487179487174" rx="3" fill="#7EA6DC" stroke="none" stroke-width="1.8" />
+<rect x="1779.7142857142858" y="215.95" width="20.714285714285715" height="56.05" rx="3" fill="#254E91" stroke="none" stroke-width="1.8" />
+<rect x="1806.4285714285713" y="261.6523076923077" width="20.714285714285715" height="10.347692307692308" rx="3" fill="#CDDEF7" stroke="none" stroke-width="1.8" />
+<rect x="1833.142857142857" y="219.68666666666667" width="20.714285714285715" height="52.31333333333333" rx="3" fill="#254E91" stroke="none" stroke-width="1.8" />
+<rect x="1859.857142857143" y="262.5146153846154" width="20.714285714285715" height="9.485384615384616" rx="3" fill="#CDDEF7" stroke="none" stroke-width="1.8" />
+<rect x="1886.5714285714287" y="228.0223076923077" width="20.714285714285715" height="43.9776923076923" rx="3" fill="#4D7BBD" stroke="none" stroke-width="1.8" />
+<rect x="1913.2857142857142" y="268" width="20.714285714285715" height="4" rx="3" fill="#CDDEF7" stroke="none" stroke-width="1.8" />
+<path d="M1750 272h187" fill="none" stroke="#9EB0C2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"  />
+<path d="M1004 717H1075V230H1115" fill="none" stroke="#644797" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow3)" />
+<path d="M1383 292v32" fill="none" stroke="#087467" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow1)" />
+<path d="M1844 292v32" fill="none" stroke="#2E5F9D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)" />
+<rect x="1115" y="324" width="883" height="144" rx="16" fill="#F8F7FE" stroke="#644797" stroke-width="1.8" />
+<text x="1338" y="362" text-anchor="middle" xml:space="preserve" font-size="25" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">平滑权重并按均值归一化</text>
+<text x="1338" y="425" xml:space="preserve" font-family="DejaVu Serif, Cambria Math, serif" text-anchor="middle" font-size="27" fill="#000000">wⱼ = (rⱼ + λ) / (r̄ + λ)</text>
+<path d="M1556 343V451" fill="none" stroke="#CBC1E5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"  />
+<text x="1778" y="362" text-anchor="middle" xml:space="preserve" font-size="25" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">按脑区对齐并缩放</text>
+<text x="1778" y="406" xml:space="preserve" font-family="DejaVu Serif, Cambria Math, serif" text-anchor="middle" font-size="25" fill="#000000">a = tanh(αr)</text>
+<text x="1778" y="444" xml:space="preserve" font-family="DejaVu Serif, Cambria Math, serif" text-anchor="middle" font-size="25" fill="#000000">b = tanh(βh)</text>
+<path d="M1556 468V499M1254 499H1859" fill="none" stroke="#273B55" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"  />
+<circle cx="1556" cy="499" r="5" fill="#273B55" stroke="none" stroke-width="2"/>
+</g>
+<g id="channels" inkscape:label="跨模态运算与相邻边界">
+<path d="M1254 499v31" fill="none" stroke="#2E5F9D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)" />
+<rect x="1115" y="530" width="279" height="214" rx="15" fill="#EAF2FE" stroke="#2E5F9D" stroke-width="1.8" />
+<text x="1254" y="571" text-anchor="middle" xml:space="preserve" font-size="28" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">影像加权</text>
+<rect x="1132" y="596" width="10.928571428571429" height="18" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1146.4285714285713" y="596" width="10.928571428571429" height="18" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1160.857142857143" y="596" width="10.928571428571429" height="18" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1175.2857142857142" y="596" width="10.928571428571429" height="18" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1189.7142857142858" y="596" width="10.928571428571429" height="18" rx="3" fill="#49B2A1" stroke="none" stroke-width="1.8" />
+<rect x="1204.142857142857" y="596" width="10.928571428571429" height="18" rx="3" fill="#49B2A1" stroke="none" stroke-width="1.8" />
+<rect x="1218.5714285714287" y="596" width="10.928571428571429" height="18" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1132" y="646" width="10.928571428571429" height="18" rx="3" fill="#7EA6DC" stroke="none" stroke-width="1.8" />
+<rect x="1146.4285714285713" y="646" width="10.928571428571429" height="18" rx="3" fill="#254E91" stroke="none" stroke-width="1.8" />
+<rect x="1160.857142857143" y="646" width="10.928571428571429" height="18" rx="3" fill="#CDDEF7" stroke="none" stroke-width="1.8" />
+<rect x="1175.2857142857142" y="646" width="10.928571428571429" height="18" rx="3" fill="#254E91" stroke="none" stroke-width="1.8" />
+<rect x="1189.7142857142858" y="646" width="10.928571428571429" height="18" rx="3" fill="#CDDEF7" stroke="none" stroke-width="1.8" />
+<rect x="1204.142857142857" y="646" width="10.928571428571429" height="18" rx="3" fill="#4D7BBD" stroke="none" stroke-width="1.8" />
+<rect x="1218.5714285714287" y="646" width="10.928571428571429" height="18" rx="3" fill="#CDDEF7" stroke="none" stroke-width="1.8" />
+<circle cx="1182.5" cy="630" r="13" fill="#FFFFFF" stroke="#644797" stroke-width="1.6"/>
+<text x="1182.5" y="637" xml:space="preserve" font-family="DejaVu Serif, Cambria Math, serif" text-anchor="middle" font-size="21" fill="#000000">⊙</text>
+<path d="M1239 628h34" fill="none" stroke="#273B55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow0)" />
+<rect x="1283" y="649.5290907666351" width="8.142857142857142" height="9.470909233364852" rx="3" fill="#CDDEF7" stroke="none" stroke-width="1.8" />
+<rect x="1297.142857142857" y="597.25" width="8.142857142857142" height="61.75" rx="3" fill="#254E91" stroke="none" stroke-width="1.8" />
+<rect x="1311.2857142857142" y="653.8274027123146" width="8.142857142857142" height="5.172597287685446" rx="3" fill="#CDDEF7" stroke="none" stroke-width="1.8" />
+<rect x="1325.4285714285713" y="642.9465892889085" width="8.142857142857142" height="16.053410711091505" rx="3" fill="#A4C3EF" stroke="none" stroke-width="1.8" />
+<rect x="1339.5714285714287" y="653.2657633045827" width="8.142857142857142" height="5.734236695417335" rx="3" fill="#CDDEF7" stroke="none" stroke-width="1.8" />
+<rect x="1353.7142857142858" y="623.8777477246957" width="8.142857142857142" height="35.12225227530433" rx="3" fill="#7EA6DC" stroke="none" stroke-width="1.8" />
+<rect x="1367.857142857143" y="654.5482514991141" width="8.142857142857142" height="4.451748500885813" rx="3" fill="#CDDEF7" stroke="none" stroke-width="1.8" />
+<path d="M1280 659h99" fill="none" stroke="#9EB0C2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"  />
+<text x="1254" y="716" xml:space="preserve" font-family="DejaVu Serif, Cambria Math, serif" text-anchor="middle" font-size="31" fill="#000000">w ⊙ h</text>
+<path d="M1254 744v35" fill="none" stroke="#2E5F9D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow2)" />
+<path d="M1556 499v31" fill="none" stroke="#087467" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow1)" />
+<rect x="1417" y="530" width="279" height="214" rx="15" fill="#E3F6F0" stroke="#087467" stroke-width="1.8" />
+<text x="1556" y="571" text-anchor="middle" xml:space="preserve" font-size="28" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">信号共现</text>
+<rect x="1434" y="596" width="10.928571428571429" height="18" rx="3" fill="#49B2A1" stroke="none" stroke-width="1.8" />
+<rect x="1448.4285714285713" y="596" width="10.928571428571429" height="18" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1462.857142857143" y="596" width="10.928571428571429" height="18" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1477.2857142857142" y="596" width="10.928571428571429" height="18" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1491.7142857142858" y="596" width="10.928571428571429" height="18" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1506.142857142857" y="596" width="10.928571428571429" height="18" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1520.5714285714287" y="596" width="10.928571428571429" height="18" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1434" y="646" width="10.928571428571429" height="18" rx="3" fill="#7EA6DC" stroke="none" stroke-width="1.8" />
+<rect x="1448.4285714285713" y="646" width="10.928571428571429" height="18" rx="3" fill="#254E91" stroke="none" stroke-width="1.8" />
+<rect x="1462.857142857143" y="646" width="10.928571428571429" height="18" rx="3" fill="#A4C3EF" stroke="none" stroke-width="1.8" />
+<rect x="1477.2857142857142" y="646" width="10.928571428571429" height="18" rx="3" fill="#254E91" stroke="none" stroke-width="1.8" />
+<rect x="1491.7142857142858" y="646" width="10.928571428571429" height="18" rx="3" fill="#A4C3EF" stroke="none" stroke-width="1.8" />
+<rect x="1506.142857142857" y="646" width="10.928571428571429" height="18" rx="3" fill="#254E91" stroke="none" stroke-width="1.8" />
+<rect x="1520.5714285714287" y="646" width="10.928571428571429" height="18" rx="3" fill="#CDDEF7" stroke="none" stroke-width="1.8" />
+<circle cx="1484.5" cy="630" r="13" fill="#FFFFFF" stroke="#644797" stroke-width="1.6"/>
+<text x="1484.5" y="637" xml:space="preserve" font-family="DejaVu Serif, Cambria Math, serif" text-anchor="middle" font-size="21" fill="#000000">⊙</text>
+<path d="M1541 628h34" fill="none" stroke="#273B55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow0)" />
+<rect x="1585" y="638.2815674805511" width="8.142857142857142" height="20.718432519448935" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1599.142857142857" y="597.25" width="8.142857142857142" height="61.75" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1613.2857142857142" y="646.5558916981392" width="8.142857142857142" height="12.444108301860796" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1627.4285714285713" y="637.3147511701992" width="8.142857142857142" height="21.68524882980081" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1641.5714285714287" y="646.3718289325798" width="8.142857142857142" height="12.628171067420189" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1655.7142857142858" y="606.5832982228773" width="8.142857142857142" height="52.4167017771227" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1669.857142857143" y="654.0688908228951" width="8.142857142857142" height="4.931109177104905" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<path d="M1582 659h99" fill="none" stroke="#9EB0C2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"  />
+<text x="1556" y="716" xml:space="preserve" font-family="DejaVu Serif, Cambria Math, serif" text-anchor="middle" font-size="31" fill="#000000">a ⊙ b</text>
+<path d="M1556 744v35" fill="none" stroke="#087467" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow1)" />
+<path d="M1858 499v31" fill="none" stroke="#644797" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow3)" />
+<rect x="1719" y="530" width="279" height="214" rx="15" fill="#F2EDFC" stroke="#644797" stroke-width="1.8" />
+<text x="1858" y="571" text-anchor="middle" xml:space="preserve" font-size="28" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">信号分歧</text>
+<rect x="1736" y="596" width="10.928571428571429" height="18" rx="3" fill="#49B2A1" stroke="none" stroke-width="1.8" />
+<rect x="1750.4285714285713" y="596" width="10.928571428571429" height="18" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1764.857142857143" y="596" width="10.928571428571429" height="18" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1779.2857142857142" y="596" width="10.928571428571429" height="18" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1793.7142857142858" y="596" width="10.928571428571429" height="18" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1808.142857142857" y="596" width="10.928571428571429" height="18" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1822.5714285714287" y="596" width="10.928571428571429" height="18" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1736" y="646" width="10.928571428571429" height="18" rx="3" fill="#7EA6DC" stroke="none" stroke-width="1.8" />
+<rect x="1750.4285714285713" y="646" width="10.928571428571429" height="18" rx="3" fill="#254E91" stroke="none" stroke-width="1.8" />
+<rect x="1764.857142857143" y="646" width="10.928571428571429" height="18" rx="3" fill="#A4C3EF" stroke="none" stroke-width="1.8" />
+<rect x="1779.2857142857142" y="646" width="10.928571428571429" height="18" rx="3" fill="#254E91" stroke="none" stroke-width="1.8" />
+<rect x="1793.7142857142858" y="646" width="10.928571428571429" height="18" rx="3" fill="#A4C3EF" stroke="none" stroke-width="1.8" />
+<rect x="1808.142857142857" y="646" width="10.928571428571429" height="18" rx="3" fill="#254E91" stroke="none" stroke-width="1.8" />
+<rect x="1822.5714285714287" y="646" width="10.928571428571429" height="18" rx="3" fill="#CDDEF7" stroke="none" stroke-width="1.8" />
+<circle cx="1786.5" cy="630" r="13" fill="#FFFFFF" stroke="#644797" stroke-width="1.6"/>
+<text x="1786.5" y="637" xml:space="preserve" font-family="DejaVu Serif, Cambria Math, serif" text-anchor="middle" font-size="21" fill="#000000">−</text>
+<path d="M1843 628h34" fill="none" stroke="#273B55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow0)" />
+<rect x="1887" y="644.8219377624146" width="8.142857142857142" height="14.178062237585431" rx="3" fill="#BEAFE0" stroke="none" stroke-width="1.8" />
+<rect x="1901.142857142857" y="642.6819890939369" width="8.142857142857142" height="16.31801090606308" rx="3" fill="#BEAFE0" stroke="none" stroke-width="1.8" />
+<rect x="1915.2857142857142" y="614.9148363190789" width="8.142857142857142" height="44.08516368092117" rx="3" fill="#8463B6" stroke="none" stroke-width="1.8" />
+<rect x="1929.4285714285713" y="635.6305058404163" width="8.142857142857142" height="23.369494159583674" rx="3" fill="#BEAFE0" stroke="none" stroke-width="1.8" />
+<rect x="1943.5714285714287" y="608.0917207260666" width="8.142857142857142" height="50.90827927393339" rx="3" fill="#8463B6" stroke="none" stroke-width="1.8" />
+<rect x="1957.7142857142858" y="636.3346336151864" width="8.142857142857142" height="22.665366384813584" rx="3" fill="#BEAFE0" stroke="none" stroke-width="1.8" />
+<rect x="1971.857142857143" y="597.25" width="8.142857142857142" height="61.75" rx="3" fill="#543888" stroke="none" stroke-width="1.8" />
+<path d="M1884 659h99" fill="none" stroke="#9EB0C2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"  />
+<text x="1858" y="716" xml:space="preserve" font-family="DejaVu Serif, Cambria Math, serif" text-anchor="middle" font-size="31" fill="#000000">| a − b |</text>
+<path d="M1858 744v35" fill="none" stroke="#644797" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow3)" />
+<rect x="1115" y="779" width="883" height="143" rx="16" fill="#FFF3DB" stroke="#A55322" stroke-width="1.8" />
+<text x="1261" y="821" text-anchor="middle" xml:space="preserve" font-size="24" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">拼接交互特征</text>
+<rect x="1136" y="850" width="8.071428571428571" height="28" rx="3" fill="#CDDEF7" stroke="none" stroke-width="1.8" />
+<rect x="1147.5714285714287" y="850" width="8.071428571428571" height="28" rx="3" fill="#254E91" stroke="none" stroke-width="1.8" />
+<rect x="1159.142857142857" y="850" width="8.071428571428571" height="28" rx="3" fill="#CDDEF7" stroke="none" stroke-width="1.8" />
+<rect x="1170.7142857142858" y="850" width="8.071428571428571" height="28" rx="3" fill="#A4C3EF" stroke="none" stroke-width="1.8" />
+<rect x="1182.2857142857142" y="850" width="8.071428571428571" height="28" rx="3" fill="#CDDEF7" stroke="none" stroke-width="1.8" />
+<rect x="1193.857142857143" y="850" width="8.071428571428571" height="28" rx="3" fill="#7EA6DC" stroke="none" stroke-width="1.8" />
+<rect x="1205.4285714285713" y="850" width="8.071428571428571" height="28" rx="3" fill="#CDDEF7" stroke="none" stroke-width="1.8" />
+<rect x="1221" y="850" width="8.071428571428571" height="28" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1232.5714285714287" y="850" width="8.071428571428571" height="28" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1244.142857142857" y="850" width="8.071428571428571" height="28" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1255.7142857142858" y="850" width="8.071428571428571" height="28" rx="3" fill="#84CFC0" stroke="none" stroke-width="1.8" />
+<rect x="1267.2857142857142" y="850" width="8.071428571428571" height="28" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1278.857142857143" y="850" width="8.071428571428571" height="28" rx="3" fill="#05695D" stroke="none" stroke-width="1.8" />
+<rect x="1290.4285714285713" y="850" width="8.071428571428571" height="28" rx="3" fill="#BAE8DD" stroke="none" stroke-width="1.8" />
+<rect x="1306" y="850" width="8.071428571428571" height="28" rx="3" fill="#BEAFE0" stroke="none" stroke-width="1.8" />
+<rect x="1317.5714285714287" y="850" width="8.071428571428571" height="28" rx="3" fill="#BEAFE0" stroke="none" stroke-width="1.8" />
+<rect x="1329.142857142857" y="850" width="8.071428571428571" height="28" rx="3" fill="#8463B6" stroke="none" stroke-width="1.8" />
+<rect x="1340.7142857142858" y="850" width="8.071428571428571" height="28" rx="3" fill="#BEAFE0" stroke="none" stroke-width="1.8" />
+<rect x="1352.2857142857142" y="850" width="8.071428571428571" height="28" rx="3" fill="#8463B6" stroke="none" stroke-width="1.8" />
+<rect x="1363.857142857143" y="850" width="8.071428571428571" height="28" rx="3" fill="#BEAFE0" stroke="none" stroke-width="1.8" />
+<rect x="1375.4285714285713" y="850" width="8.071428571428571" height="28" rx="3" fill="#543888" stroke="none" stroke-width="1.8" />
+<path d="M1398 853h42" fill="none" stroke="#273B55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow0)" />
+<text x="1543" y="821" text-anchor="middle" xml:space="preserve" font-size="23" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">加入临床特征 c</text>
+<text x="1545" y="875" xml:space="preserve" font-family="DejaVu Serif, Cambria Math, serif" text-anchor="middle" font-size="26" fill="#000000">x = [ c, I ]</text>
+<path d="M1651 853h38" fill="none" stroke="#273B55" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow0)" />
+<text x="1842" y="817" text-anchor="middle" xml:space="preserve" font-size="24" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">相邻类别分类</text>
+<rect x="1702" y="839" width="135" height="57" rx="11" fill="#FFFFFF" stroke="#A55322" stroke-width="1.3" />
+<text x="1770" y="876" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">CN / MCI</text>
+<rect x="1847" y="839" width="135" height="57" rx="11" fill="#FFFFFF" stroke="#A55322" stroke-width="1.3" />
+<text x="1915" y="876" text-anchor="middle" xml:space="preserve" font-size="22" font-weight="700" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">MCI / AD</text>
+</g>
+<text x="27" y="982" text-anchor="start" xml:space="preserve" font-size="23" font-weight="400" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">z 为标准化语义相似度，d 为桥接节点的度，f 为证据因子。</text>
+<text x="27" y="1018" text-anchor="start" xml:space="preserve" font-size="23" font-weight="400" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">横条越长，权重越高。权重来自主模型的公开路径评分。</text>
+<text x="1103" y="982" text-anchor="start" xml:space="preserve" font-size="22" font-weight="400" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">r̄ 为各脑区关联强度的均值，λ 为平滑常数，α 和 β 为缩放系数。</text>
+<text x="1103" y="1018" text-anchor="start" xml:space="preserve" font-size="22" font-weight="400" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" fill="#000000">I 表示拼接后的交互特征，⊙ 表示逐元素相乘。</text>
+</svg>

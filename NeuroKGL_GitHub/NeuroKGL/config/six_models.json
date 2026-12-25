@@ -1,0 +1,98 @@
+{
+  "cohort": "Full53",
+  "split": [
+    32,
+    30
+  ],
+  "cv": 2026,
+  "seeds": [
+    11,
+    23,
+    37,
+    51,
+    67
+  ],
+  "order": [
+    "CN",
+    "MCI",
+    "AD"
+  ],
+  "models": {
+    "PrimeKGL": "original_net+full",
+    "DemRKGL": "original_net+refined",
+    "Clinic": "clinical+c",
+    "B": "uniform+interaction",
+    "V10": "AB MiniLM+interaction",
+    "V16": "RAG Qwen+interaction"
+  },
+  "main": "V10",
+  "knowledge": "V16",
+  "final_state": "spec_locked_not_fitted",
+  "weights": "Local checkpoints required. No fitted final weights are distributed.",
+  "original_net": {
+    "optimizer": "Adam",
+    "lr": 1e-05,
+    "weight_decay": 0.0001,
+    "loss": "CE",
+    "shuffle": true,
+    "batch": 32,
+    "epoch": 200,
+    "select": "last",
+    "cnn_seed": 2026,
+    "embed_dim": 128,
+    "seq_len": 35,
+    "preprocess": "V11 fold train median and standardization"
+  },
+  "v10": {
+    "clinical": "neurokgl.anchor",
+    "trees": 400,
+    "min_samples_leaf": 4,
+    "max_features": 0.65,
+    "linear_C": 0.035,
+    "anchor_C": 0.5,
+    "inner_folds": 3,
+    "final_inner_seed": 360,
+    "tabicl_estimators": 8,
+    "tabicl_device": "cpu",
+    "clinical_head_C": 0.1,
+    "solver": "lbfgs",
+    "max_iter": 1500,
+    "prior_correction": "TabICL / sqrt(train counts)",
+    "fusion": "mean of three adjacent log odds, argmax"
+  },
+  "v16": {
+    "generator": "Qwen2.5-1.5B-Instruct BF16",
+    "cache": "knowledge/evidence.json",
+    "decode": "greedy ABC then HML",
+    "groups": 61,
+    "temperature_sampling": false,
+    "new_edges": 0
+  },
+  "evaluation": {
+    "primary": "macro_f1",
+    "secondary": [
+      "accuracy",
+      "auc",
+      "CN_recall",
+      "MCI_recall",
+      "AD_recall"
+    ],
+    "unit": "patient",
+    "refit": 535,
+    "aggregate": "mean of five per-seed scores",
+    "confirmatory": [
+      "V10-PrimeKGL",
+      "V10-DemRKGL",
+      "V10-B",
+      "V16-B",
+      "V16-V10"
+    ],
+    "correction": "Holm across five Macro-F1 contrasts, two-sided alpha=.05",
+    "bootstrap": 20000,
+    "paired_swap": 200000,
+    "seed": 20261225,
+    "validation": "secondary only",
+    "test": "once after prediction freeze",
+    "allow_tuning": false
+  }
+}

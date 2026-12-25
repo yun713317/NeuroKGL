@@ -1,0 +1,1701 @@
+[
+  {
+    "pair": "P00_1",
+    "i": 0,
+    "j": 1,
+    "path": "PG0116",
+    "sign": "Memory impairment",
+    "bridge": "progressive non-fluent aphasia",
+    "bridge_id": "27776",
+    "roi": "Temporal cortical atrophy",
+    "degree": 27,
+    "members": [
+      "PG0116"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P00_2",
+    "i": 0,
+    "j": 2,
+    "path": "PG0250",
+    "sign": "Memory impairment",
+    "bridge": "Huntington disease-like",
+    "bridge_id": "29652",
+    "roi": "Frontal cortical atrophy",
+    "degree": 79,
+    "members": [
+      "PG0250"
+    ],
+    "sources": [
+      {
+        "PMID": "30128647",
+        "doi": "10.1007/s11682-018-9938-5",
+        "verdict": "证据不足",
+        "sentence_no": "9"
+      },
+      {
+        "PMID": "28119343",
+        "doi": "10.1093/cercor/bhw418",
+        "verdict": "证据不足",
+        "sentence_no": "7"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 256,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P00_3",
+    "i": 0,
+    "j": 3,
+    "path": "PG0131",
+    "sign": "Memory impairment",
+    "bridge": "autosomal recessive spinocerebellar ataxia",
+    "bridge_id": "27803",
+    "roi": "Parietal cortical atrophy",
+    "degree": 206,
+    "members": [
+      "PG0131"
+    ],
+    "sources": [
+      {
+        "PMID": "39907937",
+        "doi": "10.1007/s11357-024-01498-1",
+        "verdict": "证据不足",
+        "sentence_no": "8"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 209,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P00_4",
+    "i": 0,
+    "j": 4,
+    "path": "PG0423",
+    "sign": "Memory impairment",
+    "bridge": "Nasu-Hakola disease",
+    "bridge_id": "32371",
+    "roi": "Ventriculomegaly",
+    "degree": 26,
+    "members": [
+      "PG0078",
+      "PG0251",
+      "PG0423",
+      "PG0478"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P00_5",
+    "i": 0,
+    "j": 5,
+    "path": "PG0195",
+    "sign": "Memory impairment",
+    "bridge": "Grn-related frontotemporal lobar degeneration with Tdp43 inclusions",
+    "bridge_id": "28467",
+    "roi": "Cerebral cortical atrophy",
+    "degree": 24,
+    "members": [
+      "PG0010",
+      "PG0033",
+      "PG0079",
+      "PG0108",
+      "PG0130",
+      "PG0132",
+      "PG0195",
+      "PG0252",
+      "PG0300",
+      "PG0322",
+      "PG0331",
+      "PG0385",
+      "PG0424",
+      "PG0445"
+    ],
+    "sources": [
+      {
+        "PMID": "41864262",
+        "doi": "10.1016/j.nlm.2026.108155",
+        "verdict": "证据不足",
+        "sentence_no": "9"
+      }
+    ],
+    "output": "AH",
+    "tokens_in": 208,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P00_6",
+    "i": 0,
+    "j": 6,
+    "path": "PG0409",
+    "sign": "Memory impairment",
+    "bridge": "glioblastoma (disease)",
+    "bridge_id": "32214",
+    "roi": "Abnormal cerebral white matter morphology",
+    "degree": 14,
+    "members": [
+      "PG0051",
+      "PG0080",
+      "PG0109",
+      "PG0117",
+      "PG0133",
+      "PG0223",
+      "PG0277",
+      "PG0339",
+      "PG0348",
+      "PG0409"
+    ],
+    "sources": [
+      {
+        "PMID": "41906163",
+        "doi": "10.1186/s13195-026-02038-z",
+        "verdict": "证据不足",
+        "sentence_no": "14"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 213,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P01_0",
+    "i": 1,
+    "j": 0,
+    "path": "PG0326",
+    "sign": "Cognitive impairment",
+    "bridge": "polymicrogyria",
+    "bridge_id": "31034",
+    "roi": "Abnormal hippocampus morphology",
+    "degree": 113,
+    "members": [
+      "PG0326"
+    ],
+    "sources": [
+      {
+        "PMID": "42364543",
+        "doi": "10.1016/j.neurobiolaging.2026.06.007",
+        "verdict": "证据不足",
+        "sentence_no": "1"
+      },
+      {
+        "PMID": "42748769",
+        "doi": "10.1016/j.pscychresns.2026.112318",
+        "verdict": "证据不足",
+        "sentence_no": "6"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 224,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P01_1",
+    "i": 1,
+    "j": 1,
+    "path": "PG0152",
+    "sign": "Cognitive impairment",
+    "bridge": "Joubert syndrome",
+    "bridge_id": "27986",
+    "roi": "Temporal cortical atrophy",
+    "degree": 196,
+    "members": [
+      "PG0152"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P01_2",
+    "i": 1,
+    "j": 2,
+    "path": "PG0253",
+    "sign": "Cognitive impairment",
+    "bridge": "Huntington disease-like",
+    "bridge_id": "29652",
+    "roi": "Frontal cortical atrophy",
+    "degree": 79,
+    "members": [
+      "PG0019",
+      "PG0040",
+      "PG0156",
+      "PG0253"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P01_3",
+    "i": 1,
+    "j": 3,
+    "path": "PG0134",
+    "sign": "Cognitive impairment",
+    "bridge": "autosomal recessive spinocerebellar ataxia",
+    "bridge_id": "27803",
+    "roi": "Parietal cortical atrophy",
+    "degree": 206,
+    "members": [
+      "PG0134"
+    ],
+    "sources": [
+      {
+        "PMID": "39488196",
+        "doi": "10.1016/j.nicl.2024.103691",
+        "verdict": "证据不足",
+        "sentence_no": "8"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 268,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P01_4",
+    "i": 1,
+    "j": 4,
+    "path": "PG0357",
+    "sign": "Cognitive impairment",
+    "bridge": "microcephaly-cardiomyopathy syndrome",
+    "bridge_id": "31468",
+    "roi": "Ventriculomegaly",
+    "degree": 13,
+    "members": [
+      "PG0000",
+      "PG0002",
+      "PG0008",
+      "PG0011",
+      "PG0020",
+      "PG0049",
+      "PG0065",
+      "PG0081",
+      "PG0096",
+      "PG0126",
+      "PG0141",
+      "PG0142",
+      "PG0153",
+      "PG0157",
+      "PG0173",
+      "PG0183",
+      "PG0186",
+      "PG0189",
+      "PG0207",
+      "PG0208",
+      "PG0211",
+      "PG0216",
+      "PG0218",
+      "PG0238",
+      "PG0245",
+      "PG0254",
+      "PG0273",
+      "PG0274",
+      "PG0291",
+      "PG0296",
+      "PG0304",
+      "PG0306",
+      "PG0319",
+      "PG0327",
+      "PG0334",
+      "PG0357",
+      "PG0381",
+      "PG0383",
+      "PG0393",
+      "PG0469",
+      "PG0479"
+    ],
+    "sources": [
+      {
+        "PMID": "40640319",
+        "doi": "10.1038/s41598-025-08497-y",
+        "verdict": "证据不足",
+        "sentence_no": "5"
+      },
+      {
+        "PMID": "42833370",
+        "doi": "10.1016/j.brainresbull.2026.112146",
+        "verdict": "证据不足",
+        "sentence_no": "1"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 268,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P01_5",
+    "i": 1,
+    "j": 5,
+    "path": "PG0466",
+    "sign": "Cognitive impairment",
+    "bridge": "microcephaly-brain defect-spasticity-hypernatremia syndrome",
+    "bridge_id": "32768",
+    "roi": "Cerebral cortical atrophy",
+    "degree": 5,
+    "members": [
+      "PG0003",
+      "PG0005",
+      "PG0021",
+      "PG0034",
+      "PG0054",
+      "PG0082",
+      "PG0099",
+      "PG0110",
+      "PG0112",
+      "PG0127",
+      "PG0135",
+      "PG0158",
+      "PG0184",
+      "PG0190",
+      "PG0200",
+      "PG0246",
+      "PG0255",
+      "PG0281",
+      "PG0305",
+      "PG0315",
+      "PG0316",
+      "PG0330",
+      "PG0354",
+      "PG0386",
+      "PG0446",
+      "PG0466"
+    ],
+    "sources": [
+      {
+        "PMID": "42203570",
+        "doi": "10.1016/j.jagp.2026.04.008",
+        "verdict": "证据不足",
+        "sentence_no": "7"
+      },
+      {
+        "PMID": "43207158",
+        "doi": "10.30773/pi.2026.0179",
+        "verdict": "证据不足",
+        "sentence_no": "11"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 354,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P01_6",
+    "i": 1,
+    "j": 6,
+    "path": "PG0384",
+    "sign": "Cognitive impairment",
+    "bridge": "homocystinuria due to methylene tetrahydrofolate reductase deficiency",
+    "bridge_id": "31682",
+    "roi": "Abnormal cerebral white matter morphology",
+    "degree": 49,
+    "members": [
+      "PG0001",
+      "PG0012",
+      "PG0039",
+      "PG0052",
+      "PG0055",
+      "PG0083",
+      "PG0111",
+      "PG0136",
+      "PG0159",
+      "PG0185",
+      "PG0224",
+      "PG0232",
+      "PG0349",
+      "PG0382",
+      "PG0384",
+      "PG0490"
+    ],
+    "sources": [
+      {
+        "PMID": "43046883",
+        "doi": "10.1002/alz.72009",
+        "verdict": "证据不足",
+        "sentence_no": "5"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 228,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P03_0",
+    "i": 3,
+    "j": 0,
+    "path": "PG0410",
+    "sign": "Short attention span",
+    "bridge": "non-syndromic intellectual disability",
+    "bridge_id": "32229",
+    "roi": "Abnormal hippocampus morphology",
+    "degree": 62,
+    "members": [
+      "PG0358",
+      "PG0410"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P03_2",
+    "i": 3,
+    "j": 2,
+    "path": "PG0359",
+    "sign": "Short attention span",
+    "bridge": "chorea-acanthocytosis",
+    "bridge_id": "31507",
+    "roi": "Frontal cortical atrophy",
+    "degree": 99,
+    "members": [
+      "PG0359"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P03_3",
+    "i": 3,
+    "j": 3,
+    "path": "PG0471",
+    "sign": "Short attention span",
+    "bridge": "Prader-Willi-like syndrome",
+    "bridge_id": "32960",
+    "roi": "Parietal cortical atrophy",
+    "degree": 65,
+    "members": [
+      "PG0471"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P03_4",
+    "i": 3,
+    "j": 4,
+    "path": "PG0467",
+    "sign": "Short attention span",
+    "bridge": "SIN3A-related intellectual disability syndrome due to a point mutation",
+    "bridge_id": "32771",
+    "roi": "Ventriculomegaly",
+    "degree": 20,
+    "members": [
+      "PG0013",
+      "PG0063",
+      "PG0066",
+      "PG0144",
+      "PG0146",
+      "PG0209",
+      "PG0219",
+      "PG0241",
+      "PG0431",
+      "PG0467",
+      "PG0472"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P03_5",
+    "i": 3,
+    "j": 5,
+    "path": "PG0147",
+    "sign": "Short attention span",
+    "bridge": "HSD10 mitochondrial disease",
+    "bridge_id": "27938",
+    "roi": "Cerebral cortical atrophy",
+    "degree": 54,
+    "members": [
+      "PG0056",
+      "PG0067",
+      "PG0145",
+      "PG0147",
+      "PG0201",
+      "PG0270",
+      "PG0301",
+      "PG0309",
+      "PG0360",
+      "PG0390"
+    ],
+    "sources": [
+      {
+        "PMID": "22176936",
+        "doi": "10.1016/j.jaac.2011.09.022",
+        "verdict": "证据不足",
+        "sentence_no": "3"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 187,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P03_6",
+    "i": 3,
+    "j": 6,
+    "path": "PG0468",
+    "sign": "Short attention span",
+    "bridge": "SIN3A-related intellectual disability syndrome due to a point mutation",
+    "bridge_id": "32771",
+    "roi": "Abnormal cerebral white matter morphology",
+    "degree": 20,
+    "members": [
+      "PG0014",
+      "PG0057",
+      "PG0233",
+      "PG0289",
+      "PG0411",
+      "PG0468"
+    ],
+    "sources": [
+      {
+        "PMID": "39298870",
+        "doi": "10.1016/j.neurobiolaging.2024.09.010",
+        "verdict": "证据不足",
+        "sentence_no": "7"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 198,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P04_1",
+    "i": 4,
+    "j": 1,
+    "path": "PG0118",
+    "sign": "Dysphasia",
+    "bridge": "progressive non-fluent aphasia",
+    "bridge_id": "27776",
+    "roi": "Temporal cortical atrophy",
+    "degree": 27,
+    "members": [
+      "PG0118"
+    ],
+    "sources": [
+      {
+        "PMID": "39447739",
+        "doi": "10.1016/j.neuropsychologia.2024.109020",
+        "verdict": "证据不足",
+        "sentence_no": "1"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 232,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P04_4",
+    "i": 4,
+    "j": 4,
+    "path": "PG0282",
+    "sign": "Dysphasia",
+    "bridge": "childhood-onset motor and cognitive regression syndrome with extrapyramidal movement disorder",
+    "bridge_id": "30027",
+    "roi": "Ventriculomegaly",
+    "degree": 42,
+    "members": [
+      "PG0046",
+      "PG0282",
+      "PG0284",
+      "PG0307",
+      "PG0447",
+      "PG0480"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P04_5",
+    "i": 4,
+    "j": 5,
+    "path": "PG0196",
+    "sign": "Dysphasia",
+    "bridge": "Grn-related frontotemporal lobar degeneration with Tdp43 inclusions",
+    "bridge_id": "28467",
+    "roi": "Cerebral cortical atrophy",
+    "degree": 24,
+    "members": [
+      "PG0196",
+      "PG0283",
+      "PG0308",
+      "PG0346",
+      "PG0448",
+      "PG0502"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P04_6",
+    "i": 4,
+    "j": 6,
+    "path": "PG0119",
+    "sign": "Dysphasia",
+    "bridge": "progressive non-fluent aphasia",
+    "bridge_id": "27776",
+    "roi": "Abnormal cerebral white matter morphology",
+    "degree": 27,
+    "members": [
+      "PG0119"
+    ],
+    "sources": [
+      {
+        "PMID": "42521939",
+        "doi": "10.1007/s10072-026-09268-x",
+        "verdict": "证据不足",
+        "sentence_no": "3"
+      }
+    ],
+    "output": "AH",
+    "tokens_in": 251,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P05_0",
+    "i": 5,
+    "j": 0,
+    "path": "PG0361",
+    "sign": "Apathy",
+    "bridge": "chorea-acanthocytosis",
+    "bridge_id": "31507",
+    "roi": "Abnormal hippocampus morphology",
+    "degree": 99,
+    "members": [
+      "PG0361"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P05_2",
+    "i": 5,
+    "j": 2,
+    "path": "PG0256",
+    "sign": "Apathy",
+    "bridge": "Huntington disease-like",
+    "bridge_id": "29652",
+    "roi": "Frontal cortical atrophy",
+    "degree": 79,
+    "members": [
+      "PG0041",
+      "PG0256",
+      "PG0362"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P05_4",
+    "i": 5,
+    "j": 4,
+    "path": "PG0449",
+    "sign": "Apathy",
+    "bridge": "Kleefstra syndrome due to 9q34 microdeletion",
+    "bridge_id": "32652",
+    "roi": "Ventriculomegaly",
+    "degree": 46,
+    "members": [
+      "PG0084",
+      "PG0212",
+      "PG0228",
+      "PG0257",
+      "PG0295",
+      "PG0399",
+      "PG0436",
+      "PG0449"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P05_5",
+    "i": 5,
+    "j": 5,
+    "path": "PG0461",
+    "sign": "Apathy",
+    "bridge": "cyanide-induced parkinsonism",
+    "bridge_id": "32700",
+    "roi": "Cerebral cortical atrophy",
+    "degree": 20,
+    "members": [
+      "PG0035",
+      "PG0085",
+      "PG0197",
+      "PG0202",
+      "PG0229",
+      "PG0258",
+      "PG0271",
+      "PG0363",
+      "PG0387",
+      "PG0450",
+      "PG0461",
+      "PG0482"
+    ],
+    "sources": [
+      {
+        "PMID": "27056065",
+        "doi": "10.1177/0891988716641248",
+        "verdict": "证据不足",
+        "sentence_no": "6"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 189,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P05_6",
+    "i": 5,
+    "j": 6,
+    "path": "PG0225",
+    "sign": "Apathy",
+    "bridge": "cerebral arteriopathy, autosomal dominant, with subcortical infarcts and leukoencephalopathy,",
+    "bridge_id": "28998",
+    "roi": "Abnormal cerebral white matter morphology",
+    "degree": 52,
+    "members": [
+      "PG0086",
+      "PG0225",
+      "PG0340",
+      "PG0350",
+      "PG0437"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P06_4",
+    "i": 6,
+    "j": 4,
+    "path": "PG0337",
+    "sign": "Agitation",
+    "bridge": "neurodevelopmental disorder with poor language and loss of hand skills",
+    "bridge_id": "31229",
+    "roi": "Ventriculomegaly",
+    "degree": 14,
+    "members": [
+      "PG0068",
+      "PG0087",
+      "PG0143",
+      "PG0148",
+      "PG0290",
+      "PG0297",
+      "PG0337",
+      "PG0470"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P06_5",
+    "i": 6,
+    "j": 5,
+    "path": "PG0198",
+    "sign": "Agitation",
+    "bridge": "Grn-related frontotemporal lobar degeneration with Tdp43 inclusions",
+    "bridge_id": "28467",
+    "roi": "Cerebral cortical atrophy",
+    "degree": 24,
+    "members": [
+      "PG0069",
+      "PG0088",
+      "PG0149",
+      "PG0198",
+      "PG0203",
+      "PG0221",
+      "PG0483"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P06_6",
+    "i": 6,
+    "j": 6,
+    "path": "PG0341",
+    "sign": "Agitation",
+    "bridge": "Huntington disease",
+    "bridge_id": "31245",
+    "roi": "Abnormal cerebral white matter morphology",
+    "degree": 55,
+    "members": [
+      "PG0089",
+      "PG0341"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P07_0",
+    "i": 7,
+    "j": 0,
+    "path": "PG0364",
+    "sign": "Irritability",
+    "bridge": "chorea-acanthocytosis",
+    "bridge_id": "31507",
+    "roi": "Abnormal hippocampus morphology",
+    "degree": 99,
+    "members": [
+      "PG0364"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P07_1",
+    "i": 7,
+    "j": 1,
+    "path": "PG0154",
+    "sign": "Irritability",
+    "bridge": "Joubert syndrome",
+    "bridge_id": "27986",
+    "roi": "Temporal cortical atrophy",
+    "degree": 196,
+    "members": [
+      "PG0154"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P07_2",
+    "i": 7,
+    "j": 2,
+    "path": "PG0259",
+    "sign": "Irritability",
+    "bridge": "Huntington disease-like",
+    "bridge_id": "29652",
+    "roi": "Frontal cortical atrophy",
+    "degree": 79,
+    "members": [
+      "PG0042",
+      "PG0160",
+      "PG0259",
+      "PG0365"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P07_4",
+    "i": 7,
+    "j": 4,
+    "path": "PG0497",
+    "sign": "Irritability",
+    "bridge": "juvenile Huntington disease",
+    "bridge_id": "33341",
+    "roi": "Ventriculomegaly",
+    "degree": 21,
+    "members": [
+      "PG0102",
+      "PG0124",
+      "PG0128",
+      "PG0140",
+      "PG0150",
+      "PG0155",
+      "PG0161",
+      "PG0172",
+      "PG0174",
+      "PG0178",
+      "PG0213",
+      "PG0239",
+      "PG0249",
+      "PG0260",
+      "PG0313",
+      "PG0402",
+      "PG0408",
+      "PG0419",
+      "PG0425",
+      "PG0429",
+      "PG0432",
+      "PG0438",
+      "PG0451",
+      "PG0481",
+      "PG0497"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P07_5",
+    "i": 7,
+    "j": 5,
+    "path": "PG0220",
+    "sign": "Irritability",
+    "bridge": "neurodevelopmental disorder with or without seizures and gait abnormalities",
+    "bridge_id": "28825",
+    "roi": "Cerebral cortical atrophy",
+    "degree": 24,
+    "members": [
+      "PG0103",
+      "PG0125",
+      "PG0129",
+      "PG0162",
+      "PG0179",
+      "PG0220",
+      "PG0261",
+      "PG0276",
+      "PG0366",
+      "PG0388",
+      "PG0398",
+      "PG0403",
+      "PG0426",
+      "PG0452"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P07_6",
+    "i": 7,
+    "j": 6,
+    "path": "PG0498",
+    "sign": "Irritability",
+    "bridge": "juvenile Huntington disease",
+    "bridge_id": "33341",
+    "roi": "Abnormal cerebral white matter morphology",
+    "degree": 21,
+    "members": [
+      "PG0104",
+      "PG0163",
+      "PG0335",
+      "PG0342",
+      "PG0351",
+      "PG0418",
+      "PG0439",
+      "PG0498"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P08_0",
+    "i": 8,
+    "j": 0,
+    "path": "PG0367",
+    "sign": "Anxiety",
+    "bridge": "chorea-acanthocytosis",
+    "bridge_id": "31507",
+    "roi": "Abnormal hippocampus morphology",
+    "degree": 99,
+    "members": [
+      "PG0367"
+    ],
+    "sources": [
+      {
+        "PMID": "42002884",
+        "doi": "10.1002/hipo.70100",
+        "verdict": "证据不足",
+        "sentence_no": "4"
+      },
+      {
+        "PMID": "42748769",
+        "doi": "10.1016/j.pscychresns.2026.112318",
+        "verdict": "证据不足",
+        "sentence_no": "6"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 260,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P08_1",
+    "i": 8,
+    "j": 1,
+    "path": "PG0120",
+    "sign": "Anxiety",
+    "bridge": "progressive non-fluent aphasia",
+    "bridge_id": "27776",
+    "roi": "Temporal cortical atrophy",
+    "degree": 27,
+    "members": [
+      "PG0120"
+    ],
+    "sources": [
+      {
+        "PMID": "37860546",
+        "doi": "10.1016/j.heliyon.2023.e20751",
+        "verdict": "证据不足",
+        "sentence_no": "8"
+      },
+      {
+        "PMID": "41142726",
+        "doi": "10.3389/fpubh.2025.1592886",
+        "verdict": "证据不足",
+        "sentence_no": "13"
+      }
+    ],
+    "output": "AH",
+    "tokens_in": 276,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P08_2",
+    "i": 8,
+    "j": 2,
+    "path": "PG0262",
+    "sign": "Anxiety",
+    "bridge": "Huntington disease-like",
+    "bridge_id": "29652",
+    "roi": "Frontal cortical atrophy",
+    "degree": 79,
+    "members": [
+      "PG0164",
+      "PG0262",
+      "PG0368"
+    ],
+    "sources": [
+      {
+        "PMID": "41048896",
+        "doi": "10.3389/fpsyt.2025.1662842",
+        "verdict": "证据不足",
+        "sentence_no": "11"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 193,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P08_4",
+    "i": 8,
+    "j": 4,
+    "path": "PG0275",
+    "sign": "Anxiety",
+    "bridge": "Luscan-Lumish syndrome",
+    "bridge_id": "29882",
+    "roi": "Ventriculomegaly",
+    "degree": 33,
+    "members": [
+      "PG0022",
+      "PG0031",
+      "PG0050",
+      "PG0064",
+      "PG0070",
+      "PG0074",
+      "PG0097",
+      "PG0165",
+      "PG0191",
+      "PG0214",
+      "PG0242",
+      "PG0263",
+      "PG0268",
+      "PG0275",
+      "PG0280",
+      "PG0285",
+      "PG0287",
+      "PG0293",
+      "PG0298",
+      "PG0317",
+      "PG0320",
+      "PG0333",
+      "PG0394",
+      "PG0395",
+      "PG0397",
+      "PG0400",
+      "PG0406",
+      "PG0416",
+      "PG0430",
+      "PG0433",
+      "PG0440",
+      "PG0444",
+      "PG0453",
+      "PG0476",
+      "PG0486",
+      "PG0488",
+      "PG0493",
+      "PG0503"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P08_5",
+    "i": 8,
+    "j": 5,
+    "path": "PG0151",
+    "sign": "Anxiety",
+    "bridge": "fragile X syndrome",
+    "bridge_id": "27967",
+    "roi": "Cerebral cortical atrophy",
+    "degree": 34,
+    "members": [
+      "PG0006",
+      "PG0023",
+      "PG0036",
+      "PG0058",
+      "PG0071",
+      "PG0113",
+      "PG0151",
+      "PG0166",
+      "PG0176",
+      "PG0180",
+      "PG0192",
+      "PG0204",
+      "PG0243",
+      "PG0264",
+      "PG0302",
+      "PG0310",
+      "PG0318",
+      "PG0323",
+      "PG0369",
+      "PG0391",
+      "PG0404",
+      "PG0407",
+      "PG0422",
+      "PG0454",
+      "PG0487",
+      "PG0494",
+      "PG0504"
+    ],
+    "sources": [
+      {
+        "PMID": "41142726",
+        "doi": "10.3389/fpubh.2025.1592886",
+        "verdict": "证据不足",
+        "sentence_no": "13"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 189,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P08_6",
+    "i": 8,
+    "j": 6,
+    "path": "PG0100",
+    "sign": "Anxiety",
+    "bridge": "steroid-responsive encephalopathy associated with autoimmune thyroiditis",
+    "bridge_id": "27715",
+    "roi": "Abnormal cerebral white matter morphology",
+    "degree": 22,
+    "members": [
+      "PG0024",
+      "PG0059",
+      "PG0100",
+      "PG0121",
+      "PG0167",
+      "PG0226",
+      "PG0321",
+      "PG0343",
+      "PG0352",
+      "PG0441",
+      "PG0491",
+      "PG0505"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P09_0",
+    "i": 9,
+    "j": 0,
+    "path": "PG0370",
+    "sign": "Disinhibition",
+    "bridge": "chorea-acanthocytosis",
+    "bridge_id": "31507",
+    "roi": "Abnormal hippocampus morphology",
+    "degree": 99,
+    "members": [
+      "PG0370"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P09_2",
+    "i": 9,
+    "j": 2,
+    "path": "PG0371",
+    "sign": "Disinhibition",
+    "bridge": "chorea-acanthocytosis",
+    "bridge_id": "31507",
+    "roi": "Frontal cortical atrophy",
+    "degree": 99,
+    "members": [
+      "PG0043",
+      "PG0371"
+    ],
+    "sources": [
+      {
+        "PMID": "21574716",
+        "doi": "10.1037/a0023863",
+        "verdict": "证据不足",
+        "sentence_no": "2"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 194,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P09_4",
+    "i": 9,
+    "j": 4,
+    "path": "PG0427",
+    "sign": "Disinhibition",
+    "bridge": "Nasu-Hakola disease",
+    "bridge_id": "32371",
+    "roi": "Ventriculomegaly",
+    "degree": 26,
+    "members": [
+      "PG0015",
+      "PG0090",
+      "PG0427"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P09_5",
+    "i": 9,
+    "j": 5,
+    "path": "PG0199",
+    "sign": "Disinhibition",
+    "bridge": "Grn-related frontotemporal lobar degeneration with Tdp43 inclusions",
+    "bridge_id": "28467",
+    "roi": "Cerebral cortical atrophy",
+    "degree": 24,
+    "members": [
+      "PG0091",
+      "PG0199",
+      "PG0324",
+      "PG0332",
+      "PG0372",
+      "PG0428"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P09_6",
+    "i": 9,
+    "j": 6,
+    "path": "PG0344",
+    "sign": "Disinhibition",
+    "bridge": "Huntington disease",
+    "bridge_id": "31245",
+    "roi": "Abnormal cerebral white matter morphology",
+    "degree": 55,
+    "members": [
+      "PG0016",
+      "PG0092",
+      "PG0344"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P10_0",
+    "i": 10,
+    "j": 0,
+    "path": "PG0475",
+    "sign": "Sleep disturbance",
+    "bridge": "contractures-developmental delay-Pierre Robin syndrome",
+    "bridge_id": "32988",
+    "roi": "Abnormal hippocampus morphology",
+    "degree": 31,
+    "members": [
+      "PG0328",
+      "PG0373",
+      "PG0412",
+      "PG0462",
+      "PG0463",
+      "PG0475"
+    ],
+    "sources": [
+      {
+        "PMID": "38123073",
+        "doi": "10.1016/j.jad.2023.12.032",
+        "verdict": "证据不足",
+        "sentence_no": "3"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 222,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P10_2",
+    "i": 10,
+    "j": 2,
+    "path": "PG0236",
+    "sign": "Sleep disturbance",
+    "bridge": "neurodevelopmental disorder with dysmorphic facies and distal limb anomalies",
+    "bridge_id": "29119",
+    "roi": "Frontal cortical atrophy",
+    "degree": 83,
+    "members": [
+      "PG0044",
+      "PG0168",
+      "PG0236",
+      "PG0374"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P10_3",
+    "i": 10,
+    "j": 3,
+    "path": "PG0464",
+    "sign": "Sleep disturbance",
+    "bridge": "Prader-Willi syndrome due to maternal uniparental disomy of chromosome 15",
+    "bridge_id": "32723",
+    "roi": "Parietal cortical atrophy",
+    "degree": 56,
+    "members": [
+      "PG0420",
+      "PG0459",
+      "PG0464",
+      "PG0473"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P10_4",
+    "i": 10,
+    "j": 4,
+    "path": "PG0338",
+    "sign": "Sleep disturbance",
+    "bridge": "neurodevelopmental disorder with poor language and loss of hand skills",
+    "bridge_id": "31229",
+    "roi": "Ventriculomegaly",
+    "degree": 14,
+    "members": [
+      "PG0009",
+      "PG0017",
+      "PG0025",
+      "PG0032",
+      "PG0075",
+      "PG0076",
+      "PG0105",
+      "PG0169",
+      "PG0187",
+      "PG0188",
+      "PG0193",
+      "PG0210",
+      "PG0230",
+      "PG0237",
+      "PG0240",
+      "PG0247",
+      "PG0248",
+      "PG0269",
+      "PG0279",
+      "PG0294",
+      "PG0299",
+      "PG0314",
+      "PG0329",
+      "PG0338",
+      "PG0356",
+      "PG0379",
+      "PG0401",
+      "PG0421",
+      "PG0434",
+      "PG0442",
+      "PG0455",
+      "PG0460",
+      "PG0465",
+      "PG0474",
+      "PG0477",
+      "PG0489",
+      "PG0495",
+      "PG0501"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P10_5",
+    "i": 10,
+    "j": 5,
+    "path": "PG0484",
+    "sign": "Sleep disturbance",
+    "bridge": "hereditary late onset Parkinson disease",
+    "bridge_id": "33241",
+    "roi": "Cerebral cortical atrophy",
+    "degree": 32,
+    "members": [
+      "PG0026",
+      "PG0037",
+      "PG0047",
+      "PG0106",
+      "PG0114",
+      "PG0170",
+      "PG0175",
+      "PG0177",
+      "PG0181",
+      "PG0194",
+      "PG0205",
+      "PG0222",
+      "PG0231",
+      "PG0292",
+      "PG0311",
+      "PG0375",
+      "PG0380",
+      "PG0405",
+      "PG0456",
+      "PG0484",
+      "PG0496"
+    ],
+    "sources": [
+      {
+        "PMID": "29973356",
+        "doi": "10.1183/13993003.00740-2018",
+        "verdict": "证据不足",
+        "sentence_no": "3"
+      },
+      {
+        "PMID": "34038462",
+        "doi": "10.1371/journal.pone.0252076",
+        "verdict": "证据不足",
+        "sentence_no": "18"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 285,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P10_6",
+    "i": 10,
+    "j": 6,
+    "path": "PG0336",
+    "sign": "Sleep disturbance",
+    "bridge": "severe intellectual disability-short stature-behavioral abnormalities-facial dysmorphism syndrome",
+    "bridge_id": "31212",
+    "roi": "Abnormal cerebral white matter morphology",
+    "degree": 29,
+    "members": [
+      "PG0018",
+      "PG0027",
+      "PG0053",
+      "PG0062",
+      "PG0077",
+      "PG0107",
+      "PG0171",
+      "PG0234",
+      "PG0244",
+      "PG0336",
+      "PG0413",
+      "PG0443"
+    ],
+    "sources": [
+      {
+        "PMID": "40929630",
+        "doi": "10.1212/wnl.0000000000214155",
+        "verdict": "支持",
+        "sentence_no": "9"
+      }
+    ],
+    "output": "AH",
+    "tokens_in": 312,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P11_0",
+    "i": 11,
+    "j": 0,
+    "path": "PG0414",
+    "sign": "Depressivity",
+    "bridge": "non-syndromic intellectual disability",
+    "bridge_id": "32229",
+    "roi": "Abnormal hippocampus morphology",
+    "degree": 62,
+    "members": [
+      "PG0376",
+      "PG0414"
+    ],
+    "sources": [
+      {
+        "PMID": "42415931",
+        "doi": "10.3389/fnagi.2026.1868746",
+        "verdict": "支持",
+        "sentence_no": "7"
+      },
+      {
+        "PMID": "42448676",
+        "doi": "10.1038/s41398-026-04223-y",
+        "verdict": "支持",
+        "sentence_no": "7"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 230,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P11_1",
+    "i": 11,
+    "j": 1,
+    "path": "PG0122",
+    "sign": "Depressivity",
+    "bridge": "progressive non-fluent aphasia",
+    "bridge_id": "27776",
+    "roi": "Temporal cortical atrophy",
+    "degree": 27,
+    "members": [
+      "PG0122"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P11_2",
+    "i": 11,
+    "j": 2,
+    "path": "PG0265",
+    "sign": "Depressivity",
+    "bridge": "Huntington disease-like",
+    "bridge_id": "29652",
+    "roi": "Frontal cortical atrophy",
+    "degree": 79,
+    "members": [
+      "PG0045",
+      "PG0265",
+      "PG0377"
+    ],
+    "sources": [
+      {
+        "PMID": "41048896",
+        "doi": "10.3389/fpsyt.2025.1662842",
+        "verdict": "证据不足",
+        "sentence_no": "11"
+      },
+      {
+        "PMID": "40759489",
+        "doi": "10.1177/08919887251361101",
+        "verdict": "证据不足",
+        "sentence_no": "1"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 344,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P11_3",
+    "i": 11,
+    "j": 3,
+    "path": "PG0137",
+    "sign": "Depressivity",
+    "bridge": "autosomal recessive spinocerebellar ataxia",
+    "bridge_id": "27803",
+    "roi": "Parietal cortical atrophy",
+    "degree": 206,
+    "members": [
+      "PG0137"
+    ],
+    "sources": []
+  },
+  {
+    "pair": "P11_4",
+    "i": 11,
+    "j": 4,
+    "path": "PG0499",
+    "sign": "Depressivity",
+    "bridge": "juvenile Huntington disease",
+    "bridge_id": "33341",
+    "roi": "Ventriculomegaly",
+    "degree": 21,
+    "members": [
+      "PG0004",
+      "PG0028",
+      "PG0072",
+      "PG0093",
+      "PG0098",
+      "PG0215",
+      "PG0217",
+      "PG0266",
+      "PG0286",
+      "PG0288",
+      "PG0396",
+      "PG0417",
+      "PG0435",
+      "PG0457",
+      "PG0499",
+      "PG0506"
+    ],
+    "sources": [
+      {
+        "PMID": "11376462",
+        "doi": "10.1002/gps.364",
+        "verdict": "证据不足",
+        "sentence_no": "6"
+      },
+      {
+        "PMID": "40759489",
+        "doi": "10.1177/08919887251361101",
+        "verdict": "证据不足",
+        "sentence_no": "2"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 241,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P11_5",
+    "i": 11,
+    "j": 5,
+    "path": "PG0355",
+    "sign": "Depressivity",
+    "bridge": "adult-onset multiple mitochondrial DNA deletion syndrome due to DGUOK deficiency",
+    "bridge_id": "31398",
+    "roi": "Cerebral cortical atrophy",
+    "degree": 31,
+    "members": [
+      "PG0007",
+      "PG0029",
+      "PG0038",
+      "PG0048",
+      "PG0060",
+      "PG0073",
+      "PG0094",
+      "PG0115",
+      "PG0138",
+      "PG0182",
+      "PG0206",
+      "PG0267",
+      "PG0272",
+      "PG0303",
+      "PG0312",
+      "PG0325",
+      "PG0347",
+      "PG0355",
+      "PG0378",
+      "PG0389",
+      "PG0392",
+      "PG0458",
+      "PG0485",
+      "PG0507"
+    ],
+    "sources": [
+      {
+        "PMID": "41242190",
+        "doi": "10.1016/j.neurobiolaging.2025.11.005",
+        "verdict": "证据不足",
+        "sentence_no": "8"
+      }
+    ],
+    "output": "AH",
+    "tokens_in": 289,
+    "tokens_out": 2
+  },
+  {
+    "pair": "P11_6",
+    "i": 11,
+    "j": 6,
+    "path": "PG0500",
+    "sign": "Depressivity",
+    "bridge": "juvenile Huntington disease",
+    "bridge_id": "33341",
+    "roi": "Abnormal cerebral white matter morphology",
+    "degree": 21,
+    "members": [
+      "PG0030",
+      "PG0061",
+      "PG0095",
+      "PG0101",
+      "PG0123",
+      "PG0139",
+      "PG0227",
+      "PG0235",
+      "PG0278",
+      "PG0345",
+      "PG0353",
+      "PG0415",
+      "PG0492",
+      "PG0500",
+      "PG0508"
+    ],
+    "sources": [
+      {
+        "PMID": "42415931",
+        "doi": "10.3389/fnagi.2026.1868746",
+        "verdict": "支持",
+        "sentence_no": "7"
+      },
+      {
+        "PMID": "42299687",
+        "doi": "10.1093/aje/kwag135",
+        "verdict": "证据不足",
+        "sentence_no": "1"
+      }
+    ],
+    "output": "BH",
+    "tokens_in": 242,
+    "tokens_out": 2
+  }
+]

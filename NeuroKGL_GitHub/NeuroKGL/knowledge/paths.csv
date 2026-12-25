@@ -1,0 +1,510 @@
+i,j,sign,bridge_id,bridge,roi_proxy,degree,cosine
+1,4,Cognitive impairment,27167,GM1 gangliosidosis,Ventriculomegaly,140,0.25106514
+1,6,Cognitive impairment,27167,GM1 gangliosidosis,Abnormal cerebral white matter morphology,140,0.2835753
+1,4,Cognitive impairment,27207,xeroderma pigmentosum,Ventriculomegaly,83,0.31688136
+1,5,Cognitive impairment,27207,xeroderma pigmentosum,Cerebral cortical atrophy,83,0.3048754
+11,4,Depressivity,27255,lissencephaly,Ventriculomegaly,50,0.20015034
+1,5,Cognitive impairment,27268,Usher syndrome,Cerebral cortical atrophy,59,0.36225206
+8,5,Anxiety,27268,Usher syndrome,Cerebral cortical atrophy,59,0.28562298
+11,5,Depressivity,27268,Usher syndrome,Cerebral cortical atrophy,59,0.31591192
+1,4,Cognitive impairment,27297,Galloway-Mowat syndrome,Ventriculomegaly,115,0.2749859
+10,4,Sleep disturbance,27297,Galloway-Mowat syndrome,Ventriculomegaly,115,0.14341736
+0,5,Memory impairment,27301,methylmalonic aciduria/acidemia and homocystinuria,Cerebral cortical atrophy,119,0.42040026
+1,4,Cognitive impairment,27304,mucopolysaccharidosis,Ventriculomegaly,274,0.32342142
+1,6,Cognitive impairment,27304,mucopolysaccharidosis,Abnormal cerebral white matter morphology,274,0.3400357
+3,4,Short attention span,27304,mucopolysaccharidosis,Ventriculomegaly,274,0.18918332
+3,6,Short attention span,27304,mucopolysaccharidosis,Abnormal cerebral white matter morphology,274,0.30086368
+9,4,Disinhibition,27304,mucopolysaccharidosis,Ventriculomegaly,274,0.116787754
+9,6,Disinhibition,27304,mucopolysaccharidosis,Abnormal cerebral white matter morphology,274,0.25754827
+10,4,Sleep disturbance,27304,mucopolysaccharidosis,Ventriculomegaly,274,0.17715096
+10,6,Sleep disturbance,27304,mucopolysaccharidosis,Abnormal cerebral white matter morphology,274,0.29182577
+1,2,Cognitive impairment,27315,limb-girdle muscular dystrophy,Frontal cortical atrophy,249,0.37425354
+1,4,Cognitive impairment,27315,limb-girdle muscular dystrophy,Ventriculomegaly,249,0.3609069
+1,5,Cognitive impairment,27334,DK1-CDG,Cerebral cortical atrophy,22,0.2793932
+8,4,Anxiety,27376,X-linked intellectual disability,Ventriculomegaly,503,0.3078792
+8,5,Anxiety,27376,X-linked intellectual disability,Cerebral cortical atrophy,503,0.31133312
+8,6,Anxiety,27376,X-linked intellectual disability,Abnormal cerebral white matter morphology,503,0.39002967
+10,4,Sleep disturbance,27376,X-linked intellectual disability,Ventriculomegaly,503,0.32329562
+10,5,Sleep disturbance,27376,X-linked intellectual disability,Cerebral cortical atrophy,503,0.35378024
+10,6,Sleep disturbance,27376,X-linked intellectual disability,Abnormal cerebral white matter morphology,503,0.40250075
+11,4,Depressivity,27376,X-linked intellectual disability,Ventriculomegaly,503,0.30587065
+11,5,Depressivity,27376,X-linked intellectual disability,Cerebral cortical atrophy,503,0.33025432
+11,6,Depressivity,27376,X-linked intellectual disability,Abnormal cerebral white matter morphology,503,0.39729816
+8,4,Anxiety,27378,Coffin-Siris syndrome,Ventriculomegaly,159,0.14035437
+10,4,Sleep disturbance,27378,Coffin-Siris syndrome,Ventriculomegaly,159,0.15405105
+0,5,Memory impairment,27402,spinocerebellar ataxia,Cerebral cortical atrophy,336,0.45324892
+1,5,Cognitive impairment,27402,spinocerebellar ataxia,Cerebral cortical atrophy,336,0.37130022
+5,5,Apathy,27402,spinocerebellar ataxia,Cerebral cortical atrophy,336,0.27560443
+8,5,Anxiety,27402,spinocerebellar ataxia,Cerebral cortical atrophy,336,0.28248557
+10,5,Sleep disturbance,27402,spinocerebellar ataxia,Cerebral cortical atrophy,336,0.3393128
+11,5,Depressivity,27402,spinocerebellar ataxia,Cerebral cortical atrophy,336,0.29485554
+1,6,Cognitive impairment,27421,nephropathic cystinosis,Abnormal cerebral white matter morphology,84,0.38210857
+1,2,Cognitive impairment,27430,Niemann-Pick disease,Frontal cortical atrophy,145,0.30160558
+5,2,Apathy,27430,Niemann-Pick disease,Frontal cortical atrophy,145,0.23175906
+7,2,Irritability,27430,Niemann-Pick disease,Frontal cortical atrophy,145,0.2550766
+9,2,Disinhibition,27430,Niemann-Pick disease,Frontal cortical atrophy,145,0.24898562
+10,2,Sleep disturbance,27430,Niemann-Pick disease,Frontal cortical atrophy,145,0.26188976
+11,2,Depressivity,27430,Niemann-Pick disease,Frontal cortical atrophy,145,0.24257988
+4,4,Dysphasia,27434,epidermolysis bullosa simplex,Ventriculomegaly,102,0.05568589
+10,5,Sleep disturbance,27470,Wolfram syndrome,Cerebral cortical atrophy,53,0.27445632
+11,5,Depressivity,27470,Wolfram syndrome,Cerebral cortical atrophy,53,0.24339409
+1,4,Cognitive impairment,27522,Noonan syndrome,Ventriculomegaly,188,0.2915273
+8,4,Anxiety,27522,Noonan syndrome,Ventriculomegaly,188,0.12871772
+0,6,Memory impairment,27530,Charcot-Marie-Tooth disease,Abnormal cerebral white matter morphology,351,0.38387373
+1,6,Cognitive impairment,27530,Charcot-Marie-Tooth disease,Abnormal cerebral white matter morphology,351,0.31822383
+10,6,Sleep disturbance,27530,Charcot-Marie-Tooth disease,Abnormal cerebral white matter morphology,351,0.27343178
+1,5,Cognitive impairment,27540,myotonic dystrophy,Cerebral cortical atrophy,115,0.33331817
+1,6,Cognitive impairment,27540,myotonic dystrophy,Abnormal cerebral white matter morphology,115,0.3841499
+3,5,Short attention span,27540,myotonic dystrophy,Cerebral cortical atrophy,115,0.32774442
+3,6,Short attention span,27540,myotonic dystrophy,Abnormal cerebral white matter morphology,115,0.34531146
+8,5,Anxiety,27540,myotonic dystrophy,Cerebral cortical atrophy,115,0.2274238
+8,6,Anxiety,27540,myotonic dystrophy,Abnormal cerebral white matter morphology,115,0.30228484
+11,5,Depressivity,27540,myotonic dystrophy,Cerebral cortical atrophy,115,0.25568932
+11,6,Depressivity,27540,myotonic dystrophy,Abnormal cerebral white matter morphology,115,0.31135243
+10,6,Sleep disturbance,27544,severe feeding difficulties-failure to thrive-microcephaly due to ASXL3 deficiency syndrome,Abnormal cerebral white matter morphology,51,0.33890396
+3,4,Short attention span,27567,"intellectual disability, autosomal dominant",Ventriculomegaly,251,0.3761617
+8,4,Anxiety,27567,"intellectual disability, autosomal dominant",Ventriculomegaly,251,0.31402707
+1,4,Cognitive impairment,27600,Seckel syndrome,Ventriculomegaly,134,0.31746495
+3,4,Short attention span,27603,"intellectual disability, X-linked",Ventriculomegaly,150,0.36539018
+3,5,Short attention span,27603,"intellectual disability, X-linked",Cerebral cortical atrophy,150,0.40195093
+6,4,Agitation,27603,"intellectual disability, X-linked",Ventriculomegaly,150,0.31391245
+6,5,Agitation,27603,"intellectual disability, X-linked",Cerebral cortical atrophy,150,0.33988273
+8,4,Anxiety,27603,"intellectual disability, X-linked",Ventriculomegaly,150,0.3033653
+8,5,Anxiety,27603,"intellectual disability, X-linked",Cerebral cortical atrophy,150,0.31433344
+11,4,Depressivity,27603,"intellectual disability, X-linked",Ventriculomegaly,150,0.30421785
+11,5,Depressivity,27603,"intellectual disability, X-linked",Cerebral cortical atrophy,150,0.331395
+8,4,Anxiety,27606,Smith-Magenis syndrome,Ventriculomegaly,95,0.14753263
+10,4,Sleep disturbance,27606,Smith-Magenis syndrome,Ventriculomegaly,95,0.17391378
+10,4,Sleep disturbance,27609,Prader-Willi syndrome,Ventriculomegaly,101,0.18638328
+10,6,Sleep disturbance,27609,Prader-Willi syndrome,Abnormal cerebral white matter morphology,101,0.30539435
+0,4,Memory impairment,27630,hereditary spastic paraplegia,Ventriculomegaly,448,0.31518888
+0,5,Memory impairment,27630,hereditary spastic paraplegia,Cerebral cortical atrophy,448,0.35278878
+0,6,Memory impairment,27630,hereditary spastic paraplegia,Abnormal cerebral white matter morphology,448,0.38617772
+1,4,Cognitive impairment,27630,hereditary spastic paraplegia,Ventriculomegaly,448,0.27432835
+1,5,Cognitive impairment,27630,hereditary spastic paraplegia,Cerebral cortical atrophy,448,0.27100253
+1,6,Cognitive impairment,27630,hereditary spastic paraplegia,Abnormal cerebral white matter morphology,448,0.3213511
+5,4,Apathy,27630,hereditary spastic paraplegia,Ventriculomegaly,448,0.115845434
+5,5,Apathy,27630,hereditary spastic paraplegia,Cerebral cortical atrophy,448,0.1952422
+5,6,Apathy,27630,hereditary spastic paraplegia,Abnormal cerebral white matter morphology,448,0.24774835
+6,4,Agitation,27630,hereditary spastic paraplegia,Ventriculomegaly,448,0.09787109
+6,5,Agitation,27630,hereditary spastic paraplegia,Cerebral cortical atrophy,448,0.20805384
+6,6,Agitation,27630,hereditary spastic paraplegia,Abnormal cerebral white matter morphology,448,0.25361603
+9,4,Disinhibition,27630,hereditary spastic paraplegia,Ventriculomegaly,448,0.12259162
+9,5,Disinhibition,27630,hereditary spastic paraplegia,Cerebral cortical atrophy,448,0.21513206
+9,6,Disinhibition,27630,hereditary spastic paraplegia,Abnormal cerebral white matter morphology,448,0.25722873
+11,4,Depressivity,27630,hereditary spastic paraplegia,Ventriculomegaly,448,0.115365066
+11,5,Depressivity,27630,hereditary spastic paraplegia,Cerebral cortical atrophy,448,0.21313843
+11,6,Depressivity,27630,hereditary spastic paraplegia,Abnormal cerebral white matter morphology,448,0.26714888
+1,4,Cognitive impairment,27651,progressive myoclonic epilepsy,Ventriculomegaly,84,0.37431657
+8,4,Anxiety,27651,progressive myoclonic epilepsy,Ventriculomegaly,84,0.21756767
+11,4,Depressivity,27651,progressive myoclonic epilepsy,Ventriculomegaly,84,0.23885131
+1,5,Cognitive impairment,27668,complex spastic paraplegia,Cerebral cortical atrophy,115,0.28158787
+8,6,Anxiety,27715,steroid-responsive encephalopathy associated with autoimmune thyroiditis,Abnormal cerebral white matter morphology,22,0.29493386
+11,6,Depressivity,27715,steroid-responsive encephalopathy associated with autoimmune thyroiditis,Abnormal cerebral white matter morphology,22,0.29793245
+7,4,Irritability,27716,pontocerebellar hypoplasia,Ventriculomegaly,221,0.23901299
+7,5,Irritability,27716,pontocerebellar hypoplasia,Cerebral cortical atrophy,221,0.31796223
+7,6,Irritability,27716,pontocerebellar hypoplasia,Abnormal cerebral white matter morphology,221,0.34254557
+10,4,Sleep disturbance,27716,pontocerebellar hypoplasia,Ventriculomegaly,221,0.25332385
+10,5,Sleep disturbance,27716,pontocerebellar hypoplasia,Cerebral cortical atrophy,221,0.3184319
+10,6,Sleep disturbance,27716,pontocerebellar hypoplasia,Abnormal cerebral white matter morphology,221,0.3451956
+0,5,Memory impairment,27721,spastic ataxia,Cerebral cortical atrophy,93,0.4340176
+0,6,Memory impairment,27721,spastic ataxia,Abnormal cerebral white matter morphology,93,0.46461916
+1,5,Cognitive impairment,27721,spastic ataxia,Cerebral cortical atrophy,93,0.34432065
+1,6,Cognitive impairment,27721,spastic ataxia,Abnormal cerebral white matter morphology,93,0.40084964
+1,5,Cognitive impairment,27743,dystonia,Cerebral cortical atrophy,106,0.3345589
+8,5,Anxiety,27743,dystonia,Cerebral cortical atrophy,106,0.21856548
+10,5,Sleep disturbance,27743,dystonia,Cerebral cortical atrophy,106,0.28200713
+11,5,Depressivity,27743,dystonia,Cerebral cortical atrophy,106,0.24583833
+0,1,Memory impairment,27776,progressive non-fluent aphasia,Temporal cortical atrophy,27,0.4977527
+0,6,Memory impairment,27776,progressive non-fluent aphasia,Abnormal cerebral white matter morphology,27,0.4987675
+4,1,Dysphasia,27776,progressive non-fluent aphasia,Temporal cortical atrophy,27,0.39635545
+4,6,Dysphasia,27776,progressive non-fluent aphasia,Abnormal cerebral white matter morphology,27,0.3757487
+8,1,Anxiety,27776,progressive non-fluent aphasia,Temporal cortical atrophy,27,0.35038194
+8,6,Anxiety,27776,progressive non-fluent aphasia,Abnormal cerebral white matter morphology,27,0.3636648
+11,1,Depressivity,27776,progressive non-fluent aphasia,Temporal cortical atrophy,27,0.38566896
+11,6,Depressivity,27776,progressive non-fluent aphasia,Abnormal cerebral white matter morphology,27,0.39242694
+7,4,Irritability,27782,NARP syndrome,Ventriculomegaly,29,0.19112565
+7,5,Irritability,27782,NARP syndrome,Cerebral cortical atrophy,29,0.3103714
+1,4,Cognitive impairment,27796,hypomyelinating leukodystrophy,Ventriculomegaly,159,0.35899985
+1,5,Cognitive impairment,27796,hypomyelinating leukodystrophy,Cerebral cortical atrophy,159,0.35979652
+7,4,Irritability,27796,hypomyelinating leukodystrophy,Ventriculomegaly,159,0.18446529
+7,5,Irritability,27796,hypomyelinating leukodystrophy,Cerebral cortical atrophy,159,0.2799102
+0,5,Memory impairment,27797,nonprogressive cerebellar atxia with intellectual disability,Cerebral cortical atrophy,46,0.47472525
+0,3,Memory impairment,27803,autosomal recessive spinocerebellar ataxia,Parietal cortical atrophy,206,0.42169315
+0,5,Memory impairment,27803,autosomal recessive spinocerebellar ataxia,Cerebral cortical atrophy,206,0.44879445
+0,6,Memory impairment,27803,autosomal recessive spinocerebellar ataxia,Abnormal cerebral white matter morphology,206,0.48127028
+1,3,Cognitive impairment,27803,autosomal recessive spinocerebellar ataxia,Parietal cortical atrophy,206,0.35122693
+1,5,Cognitive impairment,27803,autosomal recessive spinocerebellar ataxia,Cerebral cortical atrophy,206,0.37308282
+1,6,Cognitive impairment,27803,autosomal recessive spinocerebellar ataxia,Abnormal cerebral white matter morphology,206,0.42533082
+11,3,Depressivity,27803,autosomal recessive spinocerebellar ataxia,Parietal cortical atrophy,206,0.27124667
+11,5,Depressivity,27803,autosomal recessive spinocerebellar ataxia,Cerebral cortical atrophy,206,0.30372357
+11,6,Depressivity,27803,autosomal recessive spinocerebellar ataxia,Abnormal cerebral white matter morphology,206,0.3644944
+7,4,Irritability,27862,"mitochondrial complex 1 deficiency, nuclear",Ventriculomegaly,140,0.18105075
+1,4,Cognitive impairment,27892,short-rib thoracic dysplasia with or without polydactyly,Ventriculomegaly,187,0.32502306
+1,4,Cognitive impairment,27917,"mitochondrial complex 4 deficiency, nuclear",Ventriculomegaly,157,0.3591298
+6,4,Agitation,27917,"mitochondrial complex 4 deficiency, nuclear",Ventriculomegaly,157,0.1830384
+3,4,Short attention span,27923,hyperphosphatasia with intellectual disability syndrome,Ventriculomegaly,96,0.31473133
+3,5,Short attention span,27923,hyperphosphatasia with intellectual disability syndrome,Cerebral cortical atrophy,96,0.35634816
+3,4,Short attention span,27938,HSD10 mitochondrial disease,Ventriculomegaly,54,0.20417802
+3,5,Short attention span,27938,HSD10 mitochondrial disease,Cerebral cortical atrophy,54,0.3073876
+6,4,Agitation,27938,HSD10 mitochondrial disease,Ventriculomegaly,54,0.14081904
+6,5,Agitation,27938,HSD10 mitochondrial disease,Cerebral cortical atrophy,54,0.25593793
+7,4,Irritability,27962,Aicardi-Goutieres syndrome,Ventriculomegaly,117,0.08521296
+8,5,Anxiety,27967,fragile X syndrome,Cerebral cortical atrophy,34,0.25424528
+1,1,Cognitive impairment,27986,Joubert syndrome,Temporal cortical atrophy,196,0.2866501
+1,4,Cognitive impairment,27986,Joubert syndrome,Ventriculomegaly,196,0.2522454
+7,1,Irritability,27986,Joubert syndrome,Temporal cortical atrophy,196,0.2277173
+7,4,Irritability,27986,Joubert syndrome,Ventriculomegaly,196,0.11203386
+1,2,Cognitive impairment,28005,developmental and epileptic encephalopathy,Frontal cortical atrophy,403,0.40163547
+1,4,Cognitive impairment,28005,developmental and epileptic encephalopathy,Ventriculomegaly,403,0.38926506
+1,5,Cognitive impairment,28005,developmental and epileptic encephalopathy,Cerebral cortical atrophy,403,0.37717336
+1,6,Cognitive impairment,28005,developmental and epileptic encephalopathy,Abnormal cerebral white matter morphology,403,0.42060357
+7,2,Irritability,28005,developmental and epileptic encephalopathy,Frontal cortical atrophy,403,0.34800097
+7,4,Irritability,28005,developmental and epileptic encephalopathy,Ventriculomegaly,403,0.25317875
+7,5,Irritability,28005,developmental and epileptic encephalopathy,Cerebral cortical atrophy,403,0.3207527
+7,6,Irritability,28005,developmental and epileptic encephalopathy,Abnormal cerebral white matter morphology,403,0.369538
+8,2,Anxiety,28005,developmental and epileptic encephalopathy,Frontal cortical atrophy,403,0.3083915
+8,4,Anxiety,28005,developmental and epileptic encephalopathy,Ventriculomegaly,403,0.23755097
+8,5,Anxiety,28005,developmental and epileptic encephalopathy,Cerebral cortical atrophy,403,0.28313458
+8,6,Anxiety,28005,developmental and epileptic encephalopathy,Abnormal cerebral white matter morphology,403,0.34812224
+10,2,Sleep disturbance,28005,developmental and epileptic encephalopathy,Frontal cortical atrophy,403,0.365619
+10,4,Sleep disturbance,28005,developmental and epileptic encephalopathy,Ventriculomegaly,403,0.27532327
+10,5,Sleep disturbance,28005,developmental and epileptic encephalopathy,Cerebral cortical atrophy,403,0.34071267
+10,6,Sleep disturbance,28005,developmental and epileptic encephalopathy,Abnormal cerebral white matter morphology,403,0.38281402
+7,4,Irritability,28035,"D,L-2-hydroxyglutaric aciduria",Ventriculomegaly,38,0.11217965
+1,4,Cognitive impairment,28083,multiple mitochondrial dysfunctions syndrome,Ventriculomegaly,65,0.36978912
+7,4,Irritability,28083,multiple mitochondrial dysfunctions syndrome,Ventriculomegaly,65,0.22607884
+10,5,Sleep disturbance,28110,Vici syndrome,Cerebral cortical atrophy,60,0.23577699
+8,5,Anxiety,28125,leukocyte adhesion deficiency,Cerebral cortical atrophy,113,0.23504415
+10,5,Sleep disturbance,28125,leukocyte adhesion deficiency,Cerebral cortical atrophy,113,0.28429705
+7,4,Irritability,28126,Hennekam-Beemer syndrome,Ventriculomegaly,55,0.13479647
+7,5,Irritability,28175,neuronal ceroid lipofuscinosis,Cerebral cortical atrophy,119,0.23415075
+8,5,Anxiety,28175,neuronal ceroid lipofuscinosis,Cerebral cortical atrophy,119,0.21767297
+10,5,Sleep disturbance,28175,neuronal ceroid lipofuscinosis,Cerebral cortical atrophy,119,0.26021782
+11,5,Depressivity,28175,neuronal ceroid lipofuscinosis,Cerebral cortical atrophy,119,0.22107379
+1,4,Cognitive impairment,28205,combined oxidative phosphorylation defect,Ventriculomegaly,222,0.40081266
+1,5,Cognitive impairment,28205,combined oxidative phosphorylation defect,Cerebral cortical atrophy,222,0.40857276
+1,6,Cognitive impairment,28205,combined oxidative phosphorylation defect,Abnormal cerebral white matter morphology,222,0.45400473
+1,4,Cognitive impairment,28213,3p- syndrome,Ventriculomegaly,54,0.33902943
+10,4,Sleep disturbance,28367,chromosome 4q21 deletion syndrome,Ventriculomegaly,43,0.2343744
+10,4,Sleep disturbance,28411,chromosome 15q24 deletion syndrome,Ventriculomegaly,97,0.1649347
+1,4,Cognitive impairment,28431,Cornelia de Lange syndrome,Ventriculomegaly,166,0.25573778
+1,5,Cognitive impairment,28431,Cornelia de Lange syndrome,Cerebral cortical atrophy,166,0.24394695
+8,4,Anxiety,28431,Cornelia de Lange syndrome,Ventriculomegaly,166,0.10748552
+8,5,Anxiety,28431,Cornelia de Lange syndrome,Cerebral cortical atrophy,166,0.18079518
+10,4,Sleep disturbance,28431,Cornelia de Lange syndrome,Ventriculomegaly,166,0.1451967
+10,5,Sleep disturbance,28431,Cornelia de Lange syndrome,Cerebral cortical atrophy,166,0.22994909
+0,5,Memory impairment,28467,Grn-related frontotemporal lobar degeneration with Tdp43 inclusions,Cerebral cortical atrophy,24,0.39336446
+4,5,Dysphasia,28467,Grn-related frontotemporal lobar degeneration with Tdp43 inclusions,Cerebral cortical atrophy,24,0.2966662
+5,5,Apathy,28467,Grn-related frontotemporal lobar degeneration with Tdp43 inclusions,Cerebral cortical atrophy,24,0.27801773
+6,5,Agitation,28467,Grn-related frontotemporal lobar degeneration with Tdp43 inclusions,Cerebral cortical atrophy,24,0.29700947
+9,5,Disinhibition,28467,Grn-related frontotemporal lobar degeneration with Tdp43 inclusions,Cerebral cortical atrophy,24,0.31148133
+1,5,Cognitive impairment,28547,Parkinson disease,Cerebral cortical atrophy,73,0.33222425
+3,5,Short attention span,28547,Parkinson disease,Cerebral cortical atrophy,73,0.33794588
+5,5,Apathy,28547,Parkinson disease,Cerebral cortical atrophy,73,0.23634169
+6,5,Agitation,28547,Parkinson disease,Cerebral cortical atrophy,73,0.23845232
+8,5,Anxiety,28547,Parkinson disease,Cerebral cortical atrophy,73,0.21831271
+10,5,Sleep disturbance,28547,Parkinson disease,Cerebral cortical atrophy,73,0.28901276
+11,5,Depressivity,28547,Parkinson disease,Cerebral cortical atrophy,73,0.24230975
+1,4,Cognitive impairment,28595,"muscular dystrophy-dystroglycanopathy (congenital with brain and eye anomalies), type a",Ventriculomegaly,143,0.32154715
+1,4,Cognitive impairment,28601,complex cortical dysplasia with other brain malformations,Ventriculomegaly,128,0.4191069
+3,4,Short attention span,28601,complex cortical dysplasia with other brain malformations,Ventriculomegaly,128,0.3865751
+10,4,Sleep disturbance,28602,severe intellectual disability-progressive spastic diplegia syndrome,Ventriculomegaly,41,0.3105182
+1,4,Cognitive impairment,28672,holoprosencephaly,Ventriculomegaly,185,0.41322368
+5,4,Apathy,28672,holoprosencephaly,Ventriculomegaly,185,0.24529758
+7,4,Irritability,28672,holoprosencephaly,Ventriculomegaly,185,0.25330055
+8,4,Anxiety,28672,holoprosencephaly,Ventriculomegaly,185,0.25756913
+11,4,Depressivity,28672,holoprosencephaly,Ventriculomegaly,185,0.23196638
+1,4,Cognitive impairment,28744,"cerebral palsy, spastic quadriplegic",Ventriculomegaly,24,0.32938087
+11,4,Depressivity,28772,Gaucher disease,Ventriculomegaly,115,0.14030571
+1,4,Cognitive impairment,28809,3-methylglutaconic aciduria,Ventriculomegaly,115,0.33275342
+3,4,Short attention span,28809,3-methylglutaconic aciduria,Ventriculomegaly,115,0.1775572
+7,5,Irritability,28825,neurodevelopmental disorder with or without seizures and gait abnormalities,Cerebral cortical atrophy,24,0.3162673
+6,5,Agitation,28856,Rett syndrome,Cerebral cortical atrophy,48,0.24568368
+10,5,Sleep disturbance,28856,Rett syndrome,Cerebral cortical atrophy,48,0.27549034
+0,6,Memory impairment,28998,"cerebral arteriopathy, autosomal dominant, with subcortical infarcts and leukoencephalopathy,",Abnormal cerebral white matter morphology,52,0.4814312
+1,6,Cognitive impairment,28998,"cerebral arteriopathy, autosomal dominant, with subcortical infarcts and leukoencephalopathy,",Abnormal cerebral white matter morphology,52,0.40018612
+5,6,Apathy,28998,"cerebral arteriopathy, autosomal dominant, with subcortical infarcts and leukoencephalopathy,",Abnormal cerebral white matter morphology,52,0.31004155
+8,6,Anxiety,28998,"cerebral arteriopathy, autosomal dominant, with subcortical infarcts and leukoencephalopathy,",Abnormal cerebral white matter morphology,52,0.32722327
+11,6,Depressivity,28998,"cerebral arteriopathy, autosomal dominant, with subcortical infarcts and leukoencephalopathy,",Abnormal cerebral white matter morphology,52,0.33017454
+5,4,Apathy,29007,Kleefstra syndrome,Ventriculomegaly,79,0.16646154
+5,5,Apathy,29007,Kleefstra syndrome,Cerebral cortical atrophy,79,0.25112945
+10,4,Sleep disturbance,29007,Kleefstra syndrome,Ventriculomegaly,79,0.19592309
+10,5,Sleep disturbance,29007,Kleefstra syndrome,Cerebral cortical atrophy,79,0.29014003
+1,6,Cognitive impairment,29074,neurodegeneration with brain iron accumulation,Abnormal cerebral white matter morphology,137,0.4805159
+3,6,Short attention span,29074,neurodegeneration with brain iron accumulation,Abnormal cerebral white matter morphology,137,0.4673292
+10,6,Sleep disturbance,29074,neurodegeneration with brain iron accumulation,Abnormal cerebral white matter morphology,137,0.43057704
+11,6,Depressivity,29074,neurodegeneration with brain iron accumulation,Abnormal cerebral white matter morphology,137,0.42094392
+10,2,Sleep disturbance,29119,neurodevelopmental disorder with dysmorphic facies and distal limb anomalies,Frontal cortical atrophy,83,0.32009873
+10,4,Sleep disturbance,29214,16p13.2 microdeletion syndrome,Ventriculomegaly,59,0.2054371
+1,4,Cognitive impairment,29217,neuronal intranuclear inclusion disease,Ventriculomegaly,34,0.31965688
+7,4,Irritability,29231,3-hydroxyisobutyryl-CoA hydrolase deficiency,Ventriculomegaly,39,0.21454257
+10,4,Sleep disturbance,29231,3-hydroxyisobutyryl-CoA hydrolase deficiency,Ventriculomegaly,39,0.27933306
+3,4,Short attention span,29286,hypermethioninemia with deficiency of S-adenosylhomocysteine hydrolase,Ventriculomegaly,44,0.17136922
+8,4,Anxiety,29381,Tenorio syndrome,Ventriculomegaly,34,0.14508738
+8,5,Anxiety,29381,Tenorio syndrome,Cerebral cortical atrophy,34,0.23240507
+10,6,Sleep disturbance,29425,severe intellectual disability-poor language-strabismus-grimacing face-long fingers syndrome,Abnormal cerebral white matter morphology,50,0.36816722
+1,4,Cognitive impairment,29533,"neurodevelopmental disorder with progressive microcephaly, spasticity, and brain anomalies",Ventriculomegaly,69,0.39320678
+1,5,Cognitive impairment,29533,"neurodevelopmental disorder with progressive microcephaly, spasticity, and brain anomalies",Cerebral cortical atrophy,69,0.35800168
+10,4,Sleep disturbance,29631,Smith-Lemli-Opitz syndrome,Ventriculomegaly,132,0.19108889
+10,4,Sleep disturbance,29640,neurodevelopmental disorder with hypotonia and variable intellectual and behavioral abnormalities,Ventriculomegaly,30,0.31256557
+7,4,Irritability,29645,"mitochondrial DNA depletion syndrome, encephalomyopathic form with methylmalonic aciduria",Ventriculomegaly,43,0.18700984
+0,2,Memory impairment,29652,Huntington disease-like,Frontal cortical atrophy,79,0.47569275
+0,4,Memory impairment,29652,Huntington disease-like,Ventriculomegaly,79,0.45198637
+0,5,Memory impairment,29652,Huntington disease-like,Cerebral cortical atrophy,79,0.46094322
+1,2,Cognitive impairment,29652,Huntington disease-like,Frontal cortical atrophy,79,0.3825034
+1,4,Cognitive impairment,29652,Huntington disease-like,Ventriculomegaly,79,0.38995224
+1,5,Cognitive impairment,29652,Huntington disease-like,Cerebral cortical atrophy,79,0.3575012
+5,2,Apathy,29652,Huntington disease-like,Frontal cortical atrophy,79,0.3055032
+5,4,Apathy,29652,Huntington disease-like,Ventriculomegaly,79,0.24122095
+5,5,Apathy,29652,Huntington disease-like,Cerebral cortical atrophy,79,0.26776683
+7,2,Irritability,29652,Huntington disease-like,Frontal cortical atrophy,79,0.31993657
+7,4,Irritability,29652,Huntington disease-like,Ventriculomegaly,79,0.25935823
+7,5,Irritability,29652,Huntington disease-like,Cerebral cortical atrophy,79,0.29516345
+8,2,Anxiety,29652,Huntington disease-like,Frontal cortical atrophy,79,0.27951244
+8,4,Anxiety,29652,Huntington disease-like,Ventriculomegaly,79,0.2468822
+8,5,Anxiety,29652,Huntington disease-like,Cerebral cortical atrophy,79,0.25735998
+11,2,Depressivity,29652,Huntington disease-like,Frontal cortical atrophy,79,0.31475002
+11,4,Depressivity,29652,Huntington disease-like,Ventriculomegaly,79,0.25095618
+11,5,Depressivity,29652,Huntington disease-like,Cerebral cortical atrophy,79,0.28494272
+8,4,Anxiety,29661,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,Ventriculomegaly,98,0.19958247
+10,4,Sleep disturbance,29661,ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder,Ventriculomegaly,98,0.23716724
+3,5,Short attention span,29670,Kufor-Rakeb syndrome,Cerebral cortical atrophy,67,0.31226254
+5,5,Apathy,29670,Kufor-Rakeb syndrome,Cerebral cortical atrophy,67,0.24088411
+11,5,Depressivity,29796,adult-onset autosomal dominant demyelinating leukodystrophy,Cerebral cortical atrophy,34,0.32617623
+1,4,Cognitive impairment,29828,prominent glabella-microcephaly-hypogenitalism syndrome,Ventriculomegaly,33,0.31130564
+1,4,Cognitive impairment,29855,Prader-Willi syndrome due to point mutation,Ventriculomegaly,97,0.31208748
+8,4,Anxiety,29882,Luscan-Lumish syndrome,Ventriculomegaly,33,0.12502801
+7,5,Irritability,29885,"mitochondrial complex V (ATP synthase) deficiency, nuclear",Cerebral cortical atrophy,61,0.30712163
+0,6,Memory impairment,29925,"autosomal dominant cerebellar ataxia, deafness and narcolepsy",Abnormal cerebral white matter morphology,30,0.4833153
+11,6,Depressivity,29925,"autosomal dominant cerebellar ataxia, deafness and narcolepsy",Abnormal cerebral white matter morphology,30,0.36986256
+10,4,Sleep disturbance,29926,intellectual disability-feeding difficulties-developmental delay-microcephaly syndrome,Ventriculomegaly,70,0.33554307
+8,4,Anxiety,29965,tall stature-intellectual disability-facial dysmorphism syndrome,Ventriculomegaly,42,0.24487403
+1,5,Cognitive impairment,30022,alpha-N-acetylgalactosaminidase deficiency,Cerebral cortical atrophy,67,0.35088897
+4,4,Dysphasia,30027,childhood-onset motor and cognitive regression syndrome with extrapyramidal movement disorder,Ventriculomegaly,42,0.2739745
+4,5,Dysphasia,30027,childhood-onset motor and cognitive regression syndrome with extrapyramidal movement disorder,Cerebral cortical atrophy,42,0.2826037
+4,4,Dysphasia,30042,oculocerebrorenal syndrome,Ventriculomegaly,124,0.19972879
+8,4,Anxiety,30042,oculocerebrorenal syndrome,Ventriculomegaly,124,0.20539053
+11,4,Depressivity,30042,oculocerebrorenal syndrome,Ventriculomegaly,124,0.20293024
+8,4,Anxiety,30178,X-linked intellectual disability-short stature-overweight syndrome,Ventriculomegaly,50,0.25840425
+11,4,Depressivity,30178,X-linked intellectual disability-short stature-overweight syndrome,Ventriculomegaly,50,0.25213686
+3,6,Short attention span,30231,"autosomal recessive ataxia, Beauce type",Abnormal cerebral white matter morphology,43,0.39444864
+6,4,Agitation,30300,MEHMO syndrome,Ventriculomegaly,53,0.1446392
+1,4,Cognitive impairment,30312,fatal mitochondrial disease due to combined oxidative phosphorylation defect type 3,Ventriculomegaly,29,0.34205166
+10,5,Sleep disturbance,30338,intellectual disability-microcephaly-strabismus-behavioral abnormalities syndrome,Cerebral cortical atrophy,75,0.34799165
+8,4,Anxiety,30346,microcephalic primordial dwarfism,Ventriculomegaly,57,0.19312051
+10,4,Sleep disturbance,30346,microcephalic primordial dwarfism,Ventriculomegaly,57,0.2043761
+5,4,Apathy,30366,Gaucher disease perinatal lethal,Ventriculomegaly,55,0.08510658
+1,4,Cognitive impairment,30367,chromosome 1p32-p31 deletion syndrome,Ventriculomegaly,24,0.3417297
+6,4,Agitation,30416,facial dysmorphism-developmental delay-behavioral abnormalities syndrome due to WAC point mutation,Ventriculomegaly,75,0.23260805
+8,4,Anxiety,30416,facial dysmorphism-developmental delay-behavioral abnormalities syndrome due to WAC point mutation,Ventriculomegaly,75,0.22981316
+10,4,Sleep disturbance,30416,facial dysmorphism-developmental delay-behavioral abnormalities syndrome due to WAC point mutation,Ventriculomegaly,75,0.24966079
+0,5,Memory impairment,30419,MELAS syndrome,Cerebral cortical atrophy,90,0.39840806
+3,5,Short attention span,30419,MELAS syndrome,Cerebral cortical atrophy,90,0.3013389
+8,5,Anxiety,30419,MELAS syndrome,Cerebral cortical atrophy,90,0.22901261
+11,5,Depressivity,30419,MELAS syndrome,Cerebral cortical atrophy,90,0.23598574
+1,4,Cognitive impairment,30433,congenital cataracts-facial dysmorphism-neuropathy syndrome,Ventriculomegaly,49,0.28012115
+1,5,Cognitive impairment,30433,congenital cataracts-facial dysmorphism-neuropathy syndrome,Cerebral cortical atrophy,49,0.26705205
+1,4,Cognitive impairment,30512,TBCK-related intellectual disability syndrome,Ventriculomegaly,88,0.38518414
+4,4,Dysphasia,30513,encephalocraniocutaneous lipomatosis,Ventriculomegaly,71,0.09235226
+4,5,Dysphasia,30513,encephalocraniocutaneous lipomatosis,Cerebral cortical atrophy,71,0.2041758
+3,5,Short attention span,30529,Williams syndrome,Cerebral cortical atrophy,197,0.324592
+8,5,Anxiety,30529,Williams syndrome,Cerebral cortical atrophy,197,0.23698093
+10,5,Sleep disturbance,30529,Williams syndrome,Cerebral cortical atrophy,197,0.28898463
+11,5,Depressivity,30529,Williams syndrome,Cerebral cortical atrophy,197,0.2533428
+7,4,Irritability,30542,"fructose-1,6-bisphosphatase deficiency",Ventriculomegaly,39,0.2058324
+10,4,Sleep disturbance,30547,Phelan-McDermid syndrome,Ventriculomegaly,79,0.18188784
+1,5,Cognitive impairment,30553,ornithine translocase deficiency,Cerebral cortical atrophy,49,0.37819284
+1,5,Cognitive impairment,30564,Pelizaeus-Merzbacher disease,Cerebral cortical atrophy,83,0.35210985
+8,4,Anxiety,30618,DYRK1A-related intellectual disability syndrome,Ventriculomegaly,77,0.25699413
+8,5,Anxiety,30618,DYRK1A-related intellectual disability syndrome,Cerebral cortical atrophy,77,0.27553236
+1,4,Cognitive impairment,30667,lissencephaly 6 with microcephaly,Ventriculomegaly,17,0.36684674
+8,4,Anxiety,30722,Gabriele de Vries syndrome,Ventriculomegaly,72,0.17423536
+8,6,Anxiety,30722,Gabriele de Vries syndrome,Abnormal cerebral white matter morphology,72,0.27911866
+0,5,Memory impairment,30858,fragile X-associated tremor/ataxia syndrome,Cerebral cortical atrophy,48,0.375376
+8,5,Anxiety,30858,fragile X-associated tremor/ataxia syndrome,Cerebral cortical atrophy,48,0.25904477
+9,5,Disinhibition,30858,fragile X-associated tremor/ataxia syndrome,Cerebral cortical atrophy,48,0.28083295
+11,5,Depressivity,30858,fragile X-associated tremor/ataxia syndrome,Cerebral cortical atrophy,48,0.26422384
+1,0,Cognitive impairment,31034,polymicrogyria,Abnormal hippocampus morphology,113,0.39429775
+1,4,Cognitive impairment,31034,polymicrogyria,Ventriculomegaly,113,0.32654458
+10,0,Sleep disturbance,31034,polymicrogyria,Abnormal hippocampus morphology,113,0.3155616
+10,4,Sleep disturbance,31034,polymicrogyria,Ventriculomegaly,113,0.1575057
+1,5,Cognitive impairment,31045,incontinentia pigmenti,Cerebral cortical atrophy,81,0.30715424
+0,5,Memory impairment,31075,polycystic lipomembranous osteodysplasia with sclerosing leukoencephalopathy,Cerebral cortical atrophy,39,0.39283368
+9,5,Disinhibition,31075,polycystic lipomembranous osteodysplasia with sclerosing leukoencephalopathy,Cerebral cortical atrophy,39,0.2540473
+8,4,Anxiety,31089,Sotos syndrome,Ventriculomegaly,106,0.18555492
+1,4,Cognitive impairment,31095,"short stature, microcephaly, and endocrine dysfunction",Ventriculomegaly,44,0.43939525
+7,6,Irritability,31212,severe intellectual disability-short stature-behavioral abnormalities-facial dysmorphism syndrome,Abnormal cerebral white matter morphology,29,0.38176608
+10,6,Sleep disturbance,31212,severe intellectual disability-short stature-behavioral abnormalities-facial dysmorphism syndrome,Abnormal cerebral white matter morphology,29,0.38451815
+6,4,Agitation,31229,neurodevelopmental disorder with poor language and loss of hand skills,Ventriculomegaly,14,0.31127724
+10,4,Sleep disturbance,31229,neurodevelopmental disorder with poor language and loss of hand skills,Ventriculomegaly,14,0.31923574
+0,6,Memory impairment,31245,Huntington disease,Abnormal cerebral white matter morphology,55,0.4778551
+5,6,Apathy,31245,Huntington disease,Abnormal cerebral white matter morphology,55,0.3178675
+6,6,Agitation,31245,Huntington disease,Abnormal cerebral white matter morphology,55,0.32510382
+7,6,Irritability,31245,Huntington disease,Abnormal cerebral white matter morphology,55,0.34173718
+8,6,Anxiety,31245,Huntington disease,Abnormal cerebral white matter morphology,55,0.31668186
+9,6,Disinhibition,31245,Huntington disease,Abnormal cerebral white matter morphology,55,0.33113146
+11,6,Depressivity,31245,Huntington disease,Abnormal cerebral white matter morphology,55,0.33792555
+4,5,Dysphasia,31249,alpha thalassemia-X-linked intellectual disability syndrome,Cerebral cortical atrophy,76,0.33683443
+11,5,Depressivity,31249,alpha thalassemia-X-linked intellectual disability syndrome,Cerebral cortical atrophy,76,0.3240906
+0,6,Memory impairment,31385,retinal vasculopathy with cerebral leukoencephalopathy and systemic manifestations,Abnormal cerebral white matter morphology,66,0.40266705
+1,6,Cognitive impairment,31385,retinal vasculopathy with cerebral leukoencephalopathy and systemic manifestations,Abnormal cerebral white matter morphology,66,0.3298494
+5,6,Apathy,31385,retinal vasculopathy with cerebral leukoencephalopathy and systemic manifestations,Abnormal cerebral white matter morphology,66,0.24878304
+7,6,Irritability,31385,retinal vasculopathy with cerebral leukoencephalopathy and systemic manifestations,Abnormal cerebral white matter morphology,66,0.27800992
+8,6,Anxiety,31385,retinal vasculopathy with cerebral leukoencephalopathy and systemic manifestations,Abnormal cerebral white matter morphology,66,0.25891495
+11,6,Depressivity,31385,retinal vasculopathy with cerebral leukoencephalopathy and systemic manifestations,Abnormal cerebral white matter morphology,66,0.2704718
+1,5,Cognitive impairment,31398,adult-onset multiple mitochondrial DNA deletion syndrome due to DGUOK deficiency,Cerebral cortical atrophy,31,0.3386806
+11,5,Depressivity,31398,adult-onset multiple mitochondrial DNA deletion syndrome due to DGUOK deficiency,Cerebral cortical atrophy,31,0.2811544
+10,4,Sleep disturbance,31428,band heterotopia of brain,Ventriculomegaly,15,0.30632192
+1,4,Cognitive impairment,31468,microcephaly-cardiomyopathy syndrome,Ventriculomegaly,13,0.35799462
+3,0,Short attention span,31507,chorea-acanthocytosis,Abnormal hippocampus morphology,99,0.28389913
+3,2,Short attention span,31507,chorea-acanthocytosis,Frontal cortical atrophy,99,0.23623803
+3,5,Short attention span,31507,chorea-acanthocytosis,Cerebral cortical atrophy,99,0.21675597
+5,0,Apathy,31507,chorea-acanthocytosis,Abnormal hippocampus morphology,99,0.21928738
+5,2,Apathy,31507,chorea-acanthocytosis,Frontal cortical atrophy,99,0.17017098
+5,5,Apathy,31507,chorea-acanthocytosis,Cerebral cortical atrophy,99,0.12982662
+7,0,Irritability,31507,chorea-acanthocytosis,Abnormal hippocampus morphology,99,0.24860236
+7,2,Irritability,31507,chorea-acanthocytosis,Frontal cortical atrophy,99,0.20331937
+7,5,Irritability,31507,chorea-acanthocytosis,Cerebral cortical atrophy,99,0.17429772
+8,0,Anxiety,31507,chorea-acanthocytosis,Abnormal hippocampus morphology,99,0.22482646
+8,2,Anxiety,31507,chorea-acanthocytosis,Frontal cortical atrophy,99,0.17582011
+8,5,Anxiety,31507,chorea-acanthocytosis,Cerebral cortical atrophy,99,0.15677258
+9,0,Disinhibition,31507,chorea-acanthocytosis,Abnormal hippocampus morphology,99,0.23620917
+9,2,Disinhibition,31507,chorea-acanthocytosis,Frontal cortical atrophy,99,0.19839004
+9,5,Disinhibition,31507,chorea-acanthocytosis,Cerebral cortical atrophy,99,0.1690643
+10,0,Sleep disturbance,31507,chorea-acanthocytosis,Abnormal hippocampus morphology,99,0.24732858
+10,2,Sleep disturbance,31507,chorea-acanthocytosis,Frontal cortical atrophy,99,0.20671898
+10,5,Sleep disturbance,31507,chorea-acanthocytosis,Cerebral cortical atrophy,99,0.19089693
+11,0,Depressivity,31507,chorea-acanthocytosis,Abnormal hippocampus morphology,99,0.23436801
+11,2,Depressivity,31507,chorea-acanthocytosis,Frontal cortical atrophy,99,0.19259015
+11,5,Depressivity,31507,chorea-acanthocytosis,Cerebral cortical atrophy,99,0.15515588
+10,4,Sleep disturbance,31574,Christianson syndrome,Ventriculomegaly,59,0.16091141
+10,5,Sleep disturbance,31574,Christianson syndrome,Cerebral cortical atrophy,59,0.2364402
+1,4,Cognitive impairment,31606,glutaryl-CoA dehydrogenase deficiency,Ventriculomegaly,58,0.38099188
+1,6,Cognitive impairment,31606,glutaryl-CoA dehydrogenase deficiency,Abnormal cerebral white matter morphology,58,0.43313354
+1,4,Cognitive impairment,31682,homocystinuria due to methylene tetrahydrofolate reductase deficiency,Ventriculomegaly,49,0.35204166
+1,6,Cognitive impairment,31682,homocystinuria due to methylene tetrahydrofolate reductase deficiency,Abnormal cerebral white matter morphology,49,0.41014647
+0,5,Memory impairment,31710,progressive supranuclear palsy,Cerebral cortical atrophy,58,0.4344816
+1,5,Cognitive impairment,31710,progressive supranuclear palsy,Cerebral cortical atrophy,58,0.33601204
+5,5,Apathy,31710,progressive supranuclear palsy,Cerebral cortical atrophy,58,0.26737508
+7,5,Irritability,31710,progressive supranuclear palsy,Cerebral cortical atrophy,58,0.29122722
+11,5,Depressivity,31710,progressive supranuclear palsy,Cerebral cortical atrophy,58,0.27617764
+3,5,Short attention span,31730,alpha-mannosidosis,Cerebral cortical atrophy,133,0.2836549
+8,5,Anxiety,31730,alpha-mannosidosis,Cerebral cortical atrophy,133,0.20707987
+11,5,Depressivity,31730,alpha-mannosidosis,Cerebral cortical atrophy,133,0.22157541
+1,4,Cognitive impairment,31758,thanatophoric dysplasia,Ventriculomegaly,66,0.36436504
+8,4,Anxiety,31787,Malan overgrowth syndrome,Ventriculomegaly,48,0.14724928
+8,4,Anxiety,31824,Beck-Fahrner syndrome,Ventriculomegaly,36,0.17770873
+11,4,Depressivity,31824,Beck-Fahrner syndrome,Ventriculomegaly,36,0.16685984
+8,4,Anxiety,31854,Koolen de Vries syndrome,Ventriculomegaly,91,0.10482767
+7,5,Irritability,31937,acrodermatitis enteropathica,Cerebral cortical atrophy,43,0.22030663
+5,4,Apathy,31962,pyruvate carboxylase deficiency disease,Ventriculomegaly,76,0.20341802
+8,4,Anxiety,32059,7q11.23 microduplication syndrome,Ventriculomegaly,92,0.15713368
+10,4,Sleep disturbance,32059,7q11.23 microduplication syndrome,Ventriculomegaly,92,0.18060619
+7,4,Irritability,32064,PHGDH deficiency,Ventriculomegaly,48,0.19155571
+7,5,Irritability,32083,Norrie disease,Cerebral cortical atrophy,55,0.31446844
+8,5,Anxiety,32083,Norrie disease,Cerebral cortical atrophy,55,0.28195852
+10,5,Sleep disturbance,32083,Norrie disease,Cerebral cortical atrophy,55,0.33113804
+8,4,Anxiety,32129,cerebrofaciothoracic dysplasia,Ventriculomegaly,75,0.20099857
+8,5,Anxiety,32129,cerebrofaciothoracic dysplasia,Cerebral cortical atrophy,75,0.28508824
+7,4,Irritability,32169,Amish lethal microcephaly,Ventriculomegaly,30,0.1482143
+0,6,Memory impairment,32214,glioblastoma (disease),Abnormal cerebral white matter morphology,14,0.4395988
+3,0,Short attention span,32229,non-syndromic intellectual disability,Abnormal hippocampus morphology,62,0.5029034
+3,6,Short attention span,32229,non-syndromic intellectual disability,Abnormal cerebral white matter morphology,62,0.4747774
+10,0,Sleep disturbance,32229,non-syndromic intellectual disability,Abnormal hippocampus morphology,62,0.44711295
+10,6,Sleep disturbance,32229,non-syndromic intellectual disability,Abnormal cerebral white matter morphology,62,0.4482458
+11,0,Depressivity,32229,non-syndromic intellectual disability,Abnormal hippocampus morphology,62,0.454418
+11,6,Depressivity,32229,non-syndromic intellectual disability,Abnormal cerebral white matter morphology,62,0.44475093
+8,4,Anxiety,32250,"48,XXYY syndrome",Ventriculomegaly,47,0.22092149
+11,4,Depressivity,32250,"48,XXYY syndrome",Ventriculomegaly,47,0.2178186
+7,6,Irritability,32327,amoebiasis due to free-living amoebae,Abnormal cerebral white matter morphology,68,0.26144826
+7,4,Irritability,32338,angiostrongyliasis,Ventriculomegaly,37,0.035866402
+10,3,Sleep disturbance,32355,Prader-Willi syndrome due to paternal deletion of 15q11q13,Parietal cortical atrophy,61,0.23590204
+10,4,Sleep disturbance,32355,Prader-Willi syndrome due to paternal deletion of 15q11q13,Ventriculomegaly,61,0.17248803
+8,5,Anxiety,32365,Prader-Willi syndrome due to translocation,Cerebral cortical atrophy,79,0.27007228
+0,4,Memory impairment,32371,Nasu-Hakola disease,Ventriculomegaly,26,0.35672265
+0,5,Memory impairment,32371,Nasu-Hakola disease,Cerebral cortical atrophy,26,0.40159887
+7,4,Irritability,32371,Nasu-Hakola disease,Ventriculomegaly,26,0.1409537
+7,5,Irritability,32371,Nasu-Hakola disease,Cerebral cortical atrophy,26,0.269961
+9,4,Disinhibition,32371,Nasu-Hakola disease,Ventriculomegaly,26,0.1258764
+9,5,Disinhibition,32371,Nasu-Hakola disease,Cerebral cortical atrophy,26,0.27494675
+7,4,Irritability,32427,congenital enterovirus infection,Ventriculomegaly,32,0.039544545
+8,4,Anxiety,32429,17q21.31 microdeletion syndrome,Ventriculomegaly,104,0.18166614
+3,4,Short attention span,32450,dopa-responsive dystonia,Ventriculomegaly,51,0.21985279
+7,4,Irritability,32450,dopa-responsive dystonia,Ventriculomegaly,51,0.16328847
+8,4,Anxiety,32450,dopa-responsive dystonia,Ventriculomegaly,51,0.16243632
+10,4,Sleep disturbance,32450,dopa-responsive dystonia,Ventriculomegaly,51,0.18189189
+11,4,Depressivity,32450,dopa-responsive dystonia,Ventriculomegaly,51,0.15539898
+5,4,Apathy,32503,human African trypanosomiasis,Ventriculomegaly,80,0.11291745
+5,6,Apathy,32503,human African trypanosomiasis,Abnormal cerebral white matter morphology,80,0.241029
+7,4,Irritability,32503,human African trypanosomiasis,Ventriculomegaly,80,0.13720466
+7,6,Irritability,32503,human African trypanosomiasis,Abnormal cerebral white matter morphology,80,0.27507034
+8,4,Anxiety,32503,human African trypanosomiasis,Ventriculomegaly,80,0.14603284
+8,6,Anxiety,32503,human African trypanosomiasis,Abnormal cerebral white matter morphology,80,0.26667234
+10,4,Sleep disturbance,32503,human African trypanosomiasis,Ventriculomegaly,80,0.15920843
+10,6,Sleep disturbance,32503,human African trypanosomiasis,Abnormal cerebral white matter morphology,80,0.27747345
+8,4,Anxiety,32595,Koolen-de Vries syndrome due to a point mutation,Ventriculomegaly,104,0.116919585
+0,5,Memory impairment,32601,cryptococcosis,Cerebral cortical atrophy,36,0.30541378
+1,5,Cognitive impairment,32602,phakomatosis pigmentovascularis,Cerebral cortical atrophy,12,0.3139456
+4,4,Dysphasia,32652,Kleefstra syndrome due to 9q34 microdeletion,Ventriculomegaly,46,0.15084106
+4,5,Dysphasia,32652,Kleefstra syndrome due to 9q34 microdeletion,Cerebral cortical atrophy,46,0.24333066
+5,4,Apathy,32652,Kleefstra syndrome due to 9q34 microdeletion,Ventriculomegaly,46,0.13827616
+5,5,Apathy,32652,Kleefstra syndrome due to 9q34 microdeletion,Cerebral cortical atrophy,46,0.22221556
+7,4,Irritability,32652,Kleefstra syndrome due to 9q34 microdeletion,Ventriculomegaly,46,0.15856834
+7,5,Irritability,32652,Kleefstra syndrome due to 9q34 microdeletion,Cerebral cortical atrophy,46,0.26196906
+8,4,Anxiety,32652,Kleefstra syndrome due to 9q34 microdeletion,Ventriculomegaly,46,0.17069817
+8,5,Anxiety,32652,Kleefstra syndrome due to 9q34 microdeletion,Cerebral cortical atrophy,46,0.23212783
+10,4,Sleep disturbance,32652,Kleefstra syndrome due to 9q34 microdeletion,Ventriculomegaly,46,0.17389384
+10,5,Sleep disturbance,32652,Kleefstra syndrome due to 9q34 microdeletion,Cerebral cortical atrophy,46,0.26181614
+11,4,Depressivity,32652,Kleefstra syndrome due to 9q34 microdeletion,Ventriculomegaly,46,0.14261626
+11,5,Depressivity,32652,Kleefstra syndrome due to 9q34 microdeletion,Cerebral cortical atrophy,46,0.2449273
+10,3,Sleep disturbance,32656,Prader-Willi syndrome due to paternal 15q11q13 deletion,Parietal cortical atrophy,59,0.24019048
+10,4,Sleep disturbance,32656,Prader-Willi syndrome due to paternal 15q11q13 deletion,Ventriculomegaly,59,0.17952742
+5,5,Apathy,32700,cyanide-induced parkinsonism,Cerebral cortical atrophy,20,0.21230333
+10,0,Sleep disturbance,32708,Mowat-Wilson syndrome due to a ZEB2 point mutation,Abnormal hippocampus morphology,122,0.32142913
+10,0,Sleep disturbance,32714,Mowat-Wilson syndrome due to monosomy 2q22,Abnormal hippocampus morphology,107,0.26531863
+10,3,Sleep disturbance,32723,Prader-Willi syndrome due to maternal uniparental disomy of chromosome 15,Parietal cortical atrophy,56,0.20780236
+10,4,Sleep disturbance,32723,Prader-Willi syndrome due to maternal uniparental disomy of chromosome 15,Ventriculomegaly,56,0.15184486
+1,5,Cognitive impairment,32768,microcephaly-brain defect-spasticity-hypernatremia syndrome,Cerebral cortical atrophy,5,0.325792
+3,4,Short attention span,32771,SIN3A-related intellectual disability syndrome due to a point mutation,Ventriculomegaly,20,0.3254242
+3,6,Short attention span,32771,SIN3A-related intellectual disability syndrome due to a point mutation,Abnormal cerebral white matter morphology,20,0.38980305
+1,4,Cognitive impairment,32823,congenital toxoplasmosis,Ventriculomegaly,21,0.23277324
+6,4,Agitation,32931,Xq12-q13.3 duplication syndrome,Ventriculomegaly,33,0.08664262
+3,3,Short attention span,32960,Prader-Willi-like syndrome,Parietal cortical atrophy,65,0.30895147
+3,4,Short attention span,32960,Prader-Willi-like syndrome,Ventriculomegaly,65,0.22511882
+10,3,Sleep disturbance,32960,Prader-Willi-like syndrome,Parietal cortical atrophy,65,0.26915908
+10,4,Sleep disturbance,32960,Prader-Willi-like syndrome,Ventriculomegaly,65,0.20057204
+10,0,Sleep disturbance,32988,contractures-developmental delay-Pierre Robin syndrome,Abnormal hippocampus morphology,31,0.30516586
+8,4,Anxiety,33024,facial dysmorphism-developmental delay-behavioral abnormalities syndrome due to 10p11.21p12.31 microdeletion,Ventriculomegaly,39,0.23348643
+10,4,Sleep disturbance,33024,facial dysmorphism-developmental delay-behavioral abnormalities syndrome due to 10p11.21p12.31 microdeletion,Ventriculomegaly,39,0.2536658
+0,4,Memory impairment,33120,Rasmussen subacute encephalitis,Ventriculomegaly,48,0.40969414
+1,4,Cognitive impairment,33120,Rasmussen subacute encephalitis,Ventriculomegaly,48,0.3468116
+4,4,Dysphasia,33120,Rasmussen subacute encephalitis,Ventriculomegaly,48,0.19173345
+7,4,Irritability,33120,Rasmussen subacute encephalitis,Ventriculomegaly,48,0.21522844
+5,5,Apathy,33241,hereditary late onset Parkinson disease,Cerebral cortical atrophy,32,0.26675153
+6,5,Agitation,33241,hereditary late onset Parkinson disease,Cerebral cortical atrophy,32,0.28020242
+10,5,Sleep disturbance,33241,hereditary late onset Parkinson disease,Cerebral cortical atrophy,32,0.30715472
+11,5,Depressivity,33241,hereditary late onset Parkinson disease,Cerebral cortical atrophy,32,0.27190852
+8,4,Anxiety,33278,intellectual disability syndrome due to a DYRK1A point mutation,Ventriculomegaly,54,0.2662181
+8,5,Anxiety,33278,intellectual disability syndrome due to a DYRK1A point mutation,Cerebral cortical atrophy,54,0.28569162
+8,4,Anxiety,33288,WAC-related facial dysmorphism-developmental delay-behavioral abnormalities syndrome,Ventriculomegaly,61,0.23088975
+10,4,Sleep disturbance,33288,WAC-related facial dysmorphism-developmental delay-behavioral abnormalities syndrome,Ventriculomegaly,61,0.2520353
+1,6,Cognitive impairment,33290,progressive external ophthalmoplegia,Abnormal cerebral white matter morphology,95,0.38385087
+8,6,Anxiety,33290,progressive external ophthalmoplegia,Abnormal cerebral white matter morphology,95,0.30848813
+11,6,Depressivity,33290,progressive external ophthalmoplegia,Abnormal cerebral white matter morphology,95,0.3179368
+8,4,Anxiety,33291,DYRK1A-related intellectual disability syndrome due to 21q22.13q22.2 microdeletion,Ventriculomegaly,79,0.26304686
+8,5,Anxiety,33291,DYRK1A-related intellectual disability syndrome due to 21q22.13q22.2 microdeletion,Cerebral cortical atrophy,79,0.28190127
+10,4,Sleep disturbance,33291,DYRK1A-related intellectual disability syndrome due to 21q22.13q22.2 microdeletion,Ventriculomegaly,79,0.2821617
+10,5,Sleep disturbance,33291,DYRK1A-related intellectual disability syndrome due to 21q22.13q22.2 microdeletion,Cerebral cortical atrophy,79,0.30991456
+7,4,Irritability,33341,juvenile Huntington disease,Ventriculomegaly,21,0.22272363
+7,6,Irritability,33341,juvenile Huntington disease,Abnormal cerebral white matter morphology,21,0.31945622
+11,4,Depressivity,33341,juvenile Huntington disease,Ventriculomegaly,21,0.22057359
+11,6,Depressivity,33341,juvenile Huntington disease,Abnormal cerebral white matter morphology,21,0.3178019
+10,4,Sleep disturbance,33395,microcephalic primordial dwarfism due to RTTN deficiency,Ventriculomegaly,67,0.18052018
+4,5,Dysphasia,33405,Baraitser-Winter cerebrofrontofacial syndrome,Cerebral cortical atrophy,52,0.28772002
+8,4,Anxiety,33420,CLCN4-related X-linked intellectual disability syndrome,Ventriculomegaly,40,0.24289104
+8,5,Anxiety,33420,CLCN4-related X-linked intellectual disability syndrome,Cerebral cortical atrophy,40,0.25988728
+8,6,Anxiety,33420,CLCN4-related X-linked intellectual disability syndrome,Abnormal cerebral white matter morphology,40,0.3078067
+11,4,Depressivity,33420,CLCN4-related X-linked intellectual disability syndrome,Ventriculomegaly,40,0.23930413
+11,5,Depressivity,33420,CLCN4-related X-linked intellectual disability syndrome,Cerebral cortical atrophy,40,0.27071834
+11,6,Depressivity,33420,CLCN4-related X-linked intellectual disability syndrome,Abnormal cerebral white matter morphology,40,0.3105579
